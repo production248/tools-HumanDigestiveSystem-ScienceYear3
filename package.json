@@ -1,0 +1,13 @@
+{
+  "name": "edcloud-human-digestive-system-year3",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "preview": "node scripts/preview-server.mjs",
+    "check": "node scripts/check.mjs",
+    "test": "node tests/browser.mjs && node tests/eating-browser.mjs && node tests/eating-frames.mjs",
+    "test:eating": "node tests/eating-browser.mjs",
+    "test:frames": "node tests/eating-frames.mjs"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "name":"Edcloud Digestive System Adventure",
+  "short_name":"Edcloud Science",
+  "start_url":"./index.html",
+  "display":"standalone",
+  "background_color":"#fffaf0",
+  "theme_color":"#ffc129",
+  "icons":[{"src":"edcloud-app-icon.png","sizes":"any","type":"image/png","purpose":"any"}]
+}

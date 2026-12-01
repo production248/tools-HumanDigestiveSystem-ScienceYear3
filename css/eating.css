@@ -1,0 +1,169 @@
+/* Existing Edcloud tokens and shared button/dialog styles remain authoritative. */
+.activity-tabs {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+  margin-bottom: 8px;
+}
+.activity-tabs button {
+  min-width: 0;
+  min-height: 50px;
+  padding: 8px 14px;
+  border: 3px solid var(--line);
+  border-radius: 17px;
+  background: var(--pale);
+  color: var(--ink);
+  font-size: 24px;
+  line-height: 1.15;
+  font-weight: 800;
+  box-shadow: 0 4px 0 rgba(73, 43, 20, .22);
+}
+.activity-tabs button.active {
+  background: var(--yellow);
+  box-shadow: 0 5px 0 #9d672b, 0 9px 18px rgba(106, 72, 29, .18);
+}
+.eating-panel {
+  width: min(1180px, 100%);
+  margin-inline: auto;
+}
+.eating-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 10px;
+}
+.eating-heading h2 {
+  margin: 0;
+  font-size: clamp(23px, 2vw, 30px);
+  line-height: 1.15;
+}
+.eating-heading .heading-actions { max-width: none; flex-wrap: nowrap; }
+.eating-heading .compact { min-height: 40px; padding: 6px 9px; font-size: 14px; }
+.eating-scene-shell {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+  border: 3px solid #fff0ca;
+  border-radius: 20px;
+  background: #ead7b3;
+  box-shadow: 0 4px 0 rgba(64, 38, 16, .25);
+}
+.eating-stage, .eating-scene-svg { width: 100%; height: 100%; }
+.eating-stage.good { box-shadow: inset 0 0 40px #5caa5366; }
+.eating-stage.good::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border: 5px solid #68a55288;
+  border-radius: 17px;
+  pointer-events: none;
+  box-shadow: inset 0 0 35px #8fbe6a44;
+}
+.eating-scene-name {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  padding: 7px 12px;
+  border: 2px solid #d9ad63;
+  border-radius: 12px;
+  background: #fff4d8f2;
+  color: var(--ink);
+  font-size: 18px;
+  line-height: 1.2;
+}
+.eating-status {
+  position: absolute;
+  right: 10px;
+  bottom: 9px;
+  left: 10px;
+  padding: 7px 12px;
+  border: 2px solid #dfbf8b;
+  border-radius: 12px;
+  background: #fffaf0ee;
+  color: #6f451d;
+  text-align: center;
+  font-size: 17px;
+  line-height: 1.35;
+}
+.eating-status.good { color: #285c29; background: #edf7dcf5; border-color: #75a75f; }
+.eating-choices {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 8px;
+  margin-top: 10px;
+}
+.behaviour-choice {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 2px;
+  min-width: 0;
+  padding: 5px;
+  border: 3px solid var(--line);
+  border-radius: 15px;
+  background: var(--pale);
+  color: var(--ink);
+  font-size: 17px;
+  font-weight: 800;
+  line-height: 1.15;
+  text-align: center;
+  box-shadow: 0 4px 0 rgba(64, 38, 16, .28);
+}
+.behaviour-choice img { width: 70px; height: 70px; object-fit: contain; pointer-events: none; }
+.behaviour-choice span { min-height: 2.3em; display: flex; align-items: center; }
+.behaviour-choice.active { background: var(--yellow); border-color: #4a210b; }
+.behaviour-choice:hover { border-color: #f5851f; box-shadow: 0 4px 0 #4a210b55, inset 0 0 0 2px #f5851f33; }
+.eating-actions { display: flex; align-items: center; justify-content: center; gap: 12px; margin-top: 10px; }
+.eating-actions .primary-button { min-width: 210px; }
+.eating-actions button { min-height: 48px; padding: 8px 18px; font-size: 21px; }
+.eating-note { margin: 10px 0 0; font-size: 14px; line-height: 1.35; color: #fff0ca; text-align: center; }
+.eating-risk-dialog { border-color: #885321; }
+.eating-risk-dialog h2 { color: #7a350e; }
+.eating-risk-dialog h3 { margin-top: 20px; }
+
+@media (min-width: 1000px) {
+  .eating-panel { padding: 10px 14px 12px; }
+  .eating-heading { margin-bottom: 8px; }
+  .eating-scene-shell { height: clamp(380px, calc(100dvh - 388px), 480px); aspect-ratio: auto; }
+  .eating-choices { gap: 10px; margin-top: 8px; }
+  .behaviour-choice {
+    display: grid;
+    grid-template-columns: 64px minmax(0, 1fr);
+    height: 82px;
+    gap: 6px;
+    padding: 5px 8px;
+    text-align: left;
+  }
+  .behaviour-choice img { width: 64px; height: 64px; }
+  .behaviour-choice span { min-height: 0; }
+  .eating-actions { margin-top: 8px; }
+  .eating-note { margin-top: 6px; }
+}
+@media (min-width: 901px) {
+  .page-shell:not(.eating-active) { --scene-height: clamp(340px, calc(100dvh - 450px), 500px); }
+}
+@media (max-width: 760px) {
+  .activity-tabs { gap: 8px; }
+  .activity-tabs button { font-size: 20px; min-height: 66px; padding: 8px; }
+  .eating-panel { width: 100%; }
+  .eating-heading { flex-wrap: wrap; }
+  .eating-heading h2 { font-size: 26px; }
+  .eating-heading .heading-actions { width: 100%; justify-content: flex-end; }
+  .eating-scene-shell { aspect-ratio: auto; }
+  .eating-stage { aspect-ratio: 16 / 9; height: auto; }
+  .eating-status { position: relative; inset: auto; border-radius: 0; border-width: 2px 0 0; font-size: 16px; }
+  .eating-scene-name { top: 6px; left: 6px; padding: 4px 8px; font-size: 15px; }
+  .eating-choices { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 7px; }
+  .behaviour-choice { font-size: 16px; }
+  .behaviour-choice img { width: 64px; height: 64px; }
+  .eating-actions { gap: 8px; }
+  .eating-actions .primary-button { min-width: 0; flex: 1; }
+  .eating-actions button { font-size: 19px; padding: 9px 12px; }
+  .eating-risk-dialog { padding: 24px 18px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .behaviour-choice { transition: none; }
+}

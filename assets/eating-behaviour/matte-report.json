@@ -1,0 +1,1926 @@
+﻿[
+    {
+        "id":  "normal-static",
+        "source":  "eating-behaviour-normal.jpg",
+        "output":  "processed/normal.png",
+        "crop":  [
+                     0,
+                     0,
+                     1376,
+                     768
+                 ],
+        "stats":  {
+                      "removedPixels":  896467,
+                      "refinedPixels":  16783,
+                      "regions":  [
+                                      {
+                                          "label":  6,
+                                          "area":  11.75,
+                                          "bounds":  [
+                                                         373,
+                                                         88,
+                                                         4,
+                                                         4
+                                                     ],
+                                          "removed":  false
+                                      },
+                                      {
+                                          "label":  7,
+                                          "area":  25.5,
+                                          "bounds":  [
+                                                         286,
+                                                         196,
+                                                         9,
+                                                         5
+                                                     ],
+                                          "removed":  false
+                                      },
+                                      {
+                                          "label":  8,
+                                          "area":  276.25,
+                                          "bounds":  [
+                                                         421,
+                                                         213,
+                                                         8,
+                                                         45
+                                                     ],
+                                          "removed":  true
+                                      },
+                                      {
+                                          "label":  9,
+                                          "area":  523.5,
+                                          "bounds":  [
+                                                         289,
+                                                         234,
+                                                         30,
+                                                         96
+                                                     ],
+                                          "removed":  true
+                                      },
+                                      {
+                                          "label":  10,
+                                          "area":  506.25,
+                                          "bounds":  [
+                                                         335,
+                                                         283,
+                                                         10,
+                                                         54
+                                                     ],
+                                          "removed":  true
+                                      },
+                                      {
+                                          "label":  11,
+                                          "area":  470.25,
+                                          "bounds":  [
+                                                         363,
+                                                         288,
+                                                         21,
+                                                         58
+                                                     ],
+                                          "removed":  true
+                                      },
+                                      {
+                                          "label":  16,
+                                          "area":  5.5,
+                                          "bounds":  [
+                                                         330,
+                                                         339,
+                                                         4,
+                                                         2
+                                                     ],
+                                          "removed":  true
+                                      }
+                                  ]
+                  },
+        "offset":  [
+                       0,
+                       0
+                   ]
+    },
+    {
+        "id":  "fast-static",
+        "source":  "eating-behaviour-fast.jpg",
+        "output":  "processed/fast.png",
+        "crop":  [
+                     0,
+                     0,
+                     1376,
+                     768
+                 ],
+        "stats":  {
+                      "removedPixels":  893792,
+                      "refinedPixels":  16812,
+                      "regions":  [
+                                      {
+                                          "label":  2,
+                                          "area":  3.5,
+                                          "bounds":  [
+                                                         324,
+                                                         104,
+                                                         2,
+                                                         2
+                                                     ],
+                                          "removed":  false
+                                      },
+                                      {
+                                          "label":  3,
+                                          "area":  15.25,
+                                          "bounds":  [
+                                                         351,
+                                                         105,
+                                                         6,
+                                                         5
+                                                     ],
+                                          "removed":  false
+                                      },
+                                      {
+                                          "label":  6,
+                                          "area":  25.25,
+                                          "bounds":  [
+                                                         286,
+                                                         196,
+                                                         8,
+                                                         5
+                                                     ],
+                                          "removed":  false
+                                      },
+                                      {
+                                          "label":  7,
+                                          "area":  252,
+                                          "bounds":  [
+                                                         421,
+                                                         214,
+                                                         8,
+                                                         43
+                                                     ],
+                                          "removed":  true
+                                      },
+                                      {
+                                          "label":  8,
+                                          "area":  525.25,
+                                          "bounds":  [
+                                                         289,
+                                                         234,
+                                                         31,
+                                                         96
+                                                     ],
+                                          "removed":  true
+                                      },
+                                      {
+                                          "label":  9,
+                                          "area":  505.75,
+                                          "bounds":  [
+                                                         335,
+                                                         283,
+                                                         10,
+                                                         54
+                                                     ],
+                                          "removed":  true
+                                      },
+                                      {
+                                          "label":  10,
+                                          "area":  465.25,
+                                          "bounds":  [
+                                                         363,
+                                                         288,
+                                                         21,
+                                                         57
+                                                     ],
+                                          "removed":  true
+                                      },
+                                      {
+                                          "label":  14,
+                                          "area":  5,
+                                          "bounds":  [
+                                                         330,
+                                                         339,
+                                                         4,
+                                                         2
+                                                     ],
+                                          "removed":  true
+                                      }
+                                  ]
+                  },
+        "offset":  [
+                       0,
+                       0
+                   ]
+    },
+    {
+        "id":  "talking-static",
+        "source":  "eating-behaviour-talking.jpg",
+        "output":  "processed/talking.png",
+        "crop":  [
+                     0,
+                     0,
+                     1376,
+                     768
+                 ],
+        "stats":  {
+                      "removedPixels":  799631,
+                      "refinedPixels":  24636,
+                      "regions":  [
+                                      {
+                                          "label":  5,
+                                          "area":  5,
+                                          "bounds":  [
+                                                         368,
+                                                         95,
+                                                         2,
+                                                         3
+                                                     ],
+                                          "removed":  false
+                                      },
+                                      {
+                                          "label":  17,
+                                          "area":  14,
+                                          "bounds":  [
+                                                         377,
+                                                         174,
+                                                         8,
+                                                         4
+                                                     ],
+                                          "removed":  false
+                                      },
+                                      {
+                                          "label":  19,
+                                          "area":  44,
+                                          "bounds":  [
+                                                         239,
+                                                         190,
+                                                         7,
+                                                         11
+                                                     ],
+                                          "removed":  true
+                                      },
+                                      {
+                                          "label":  20,
+                                          "area":  9,
+                                          "bounds":  [
+                                                         321,
+                                                         190,
+                                                         6,
+                                                         3
+                                                     ],
+                                          "removed":  false
+                                      },
+                                      {
+                                          "label":  21,
+                                          "area":  883.75,
+                                          "bounds":  [
+                                                         149,
+                                                         207,
+                                                         25,
+                                                         53
+                                                     ],
+                                          "removed":  true
+                                      },
+                                      {
+                                          "label":  22,
+                                          "area":  730.5,
+                                          "bounds":  [
+                                                         413,
+                                                         227,
+                                                         16,
+                                                         74
+                                                     ],
+                                          "removed":  true
+                                      },
+                                      {
+                                          "label":  23,
+                                          "area":  137,
+                                          "bounds":  [
+                                                         304,
+                                                         235,
+                                                         19,
+                                                         9
+                                                     ],
+                                          "removed":  true
+                                      },
+                                      {
+                                          "label":  24,
+                                          "area":  4,
+                                          "bounds":  [
+                                                         217,
+                                                         240,
+                                                         0,
+                                                         8
+                                                     ],
+                                          "removed":  false
+                                      },
+                                      {
+                                          "label":  29,
+                                          "area":  332.75,
+                                          "bounds":  [
+                                                         360,
+                                                         268,
+                                                         9,
+                                                         51
+                                                     ],
+                                          "removed":  true
+                                      },
+                                      {
+                                          "label":  30,
+                                          "area":  78.5,
+                                          "bounds":  [
+                                                         241,
+                                                         287,
+                                                         3,
+                                                         32
+                                                     ],
+                                          "removed":  true
+                                      },
+                                      {
+                                          "label":  32,
+                                          "area":  7.5,
+                                          "bounds":  [
+                                                         385,
+                                                         295,
+                                                         1,
+                                                         5
+                                                     ],
+                                          "removed":  true
+                                      },
+                                      {
+                                          "label":  34,
+                                          "area":  15.75,
+                                          "bounds":  [
+                                                         233,
+                                                         321,
+                                                         6,
+                                                         7
+                                                     ],
+                                          "removed":  true
+                                      }
+                                  ]
+                  },
+        "offset":  [
+                       0,
+                       0
+                   ]
+    },
+    {
+        "id":  "running-static",
+        "source":  "eating-behaviour-running.jpg",
+        "output":  "processed/running.png",
+        "crop":  [
+                     0,
+                     0,
+                     1376,
+                     768
+                 ],
+        "stats":  {
+                      "removedPixels":  959722,
+                      "refinedPixels":  9137,
+                      "regions":  [
+                                      {
+                                          "label":  3,
+                                          "area":  9.75,
+                                          "bounds":  [
+                                                         353,
+                                                         90,
+                                                         3,
+                                                         5
+                                                     ],
+                                          "removed":  false
+                                      },
+                                      {
+                                          "label":  4,
+                                          "area":  14.5,
+                                          "bounds":  [
+                                                         306,
+                                                         159,
+                                                         5,
+                                                         4
+                                                     ],
+                                          "removed":  false
+                                      }
+                                  ]
+                  },
+        "offset":  [
+                       0,
+                       0
+                   ]
+    },
+    {
+        "id":  "jumping-static",
+        "source":  "eating-behaviour-jumping.jpg",
+        "output":  "processed/jumping.png",
+        "crop":  [
+                     0,
+                     0,
+                     1376,
+                     768
+                 ],
+        "stats":  {
+                      "removedPixels":  970271,
+                      "refinedPixels":  7508,
+                      "regions":  [
+                                      {
+                                          "label":  3,
+                                          "area":  10.25,
+                                          "bounds":  [
+                                                         353,
+                                                         85,
+                                                         3,
+                                                         4
+                                                     ],
+                                          "removed":  false
+                                      },
+                                      {
+                                          "label":  4,
+                                          "area":  50.5,
+                                          "bounds":  [
+                                                         332,
+                                                         122,
+                                                         12,
+                                                         7
+                                                     ],
+                                          "removed":  true
+                                      },
+                                      {
+                                          "label":  5,
+                                          "area":  15.5,
+                                          "bounds":  [
+                                                         309,
+                                                         143,
+                                                         5,
+                                                         4
+                                                     ],
+                                          "removed":  false
+                                      },
+                                      {
+                                          "label":  6,
+                                          "area":  13.5,
+                                          "bounds":  [
+                                                         436,
+                                                         209,
+                                                         4,
+                                                         5
+                                                     ],
+                                          "removed":  false
+                                      }
+                                  ]
+                  },
+        "offset":  [
+                       0,
+                       0
+                   ]
+    },
+    {
+        "id":  "normal-1",
+        "source":  "eating-behaviour-slow-spritesheet.jpg",
+        "output":  "frames/normal-1.png",
+        "crop":  [
+                     0,
+                     0,
+                     688,
+                     384
+                 ],
+        "stats":  {
+                      "removedPixels":  223835,
+                      "refinedPixels":  3828,
+                      "regions":  [
+                                      {
+                                          "label":  2,
+                                          "area":  257,
+                                          "bounds":  [
+                                                         424,
+                                                         224,
+                                                         9,
+                                                         41
+                                                     ],
+                                          "removed":  true
+                                      },
+                                      {
+                                          "label":  3,
+                                          "area":  488,
+                                          "bounds":  [
+                                                         296,
+                                                         244,
+                                                         24,
+                                                         82
+                                                     ],
+                                          "removed":  true
+                                      },
+                                      {
+                                          "label":  4,
+                                          "area":  162,
+                                          "bounds":  [
+                                                         380,
+                                                         296,
+                                                         6,
+                                                         33
+                                                     ],
+                                          "removed":  true
+                                      }
+                                  ]
+                  },
+        "offset":  [
+                       0,
+                       0
+                   ]
+    },
+    {
+        "id":  "normal-2",
+        "source":  "eating-behaviour-slow-spritesheet.jpg",
+        "output":  "frames/normal-2.png",
+        "crop":  [
+                     688,
+                     0,
+                     688,
+                     384
+                 ],
+        "stats":  {
+                      "removedPixels":  222867,
+                      "refinedPixels":  3293,
+                      "regions":  [
+                                      {
+                                          "label":  2,
+                                          "area":  282,
+                                          "bounds":  [
+                                                         422,
+                                                         222,
+                                                         9,
+                                                         43
+                                                     ],
+                                          "removed":  true
+                                      },
+                                      {
+                                          "label":  3,
+                                          "area":  107,
+                                          "bounds":  [
+                                                         306,
+                                                         244,
+                                                         15,
+                                                         14
+                                                     ],
+                                          "removed":  true
+                                      },
+                                      {
+                                          "label":  4,
+                                          "area":  44,
+                                          "bounds":  [
+                                                         384,
+                                                         298,
+                                                         2,
+                                                         24
+                                                     ],
+                                          "removed":  true
+                                      },
+                                      {
+                                          "label":  5,
+                                          "area":  26,
+                                          "bounds":  [
+                                                         306,
+                                                         307,
+                                                         3,
+                                                         15
+                                                     ],
+                                          "removed":  true
+                                      },
+                                      {
+                                          "label":  6,
+                                          "area":  6,
+                                          "bounds":  [
+                                                         369,
+                                                         323,
+                                                         2,
+                                                         3
+                                                     ],
+                                          "removed":  true
+                                      }
+                                  ]
+                  },
+        "offset":  [
+                       -1,
+                       0
+                   ]
+    },
+    {
+        "id":  "normal-3",
+        "source":  "eating-behaviour-slow-spritesheet.jpg",
+        "output":  "frames/normal-3.png",
+        "crop":  [
+                     0,
+                     384,
+                     688,
+                     384
+                 ],
+        "stats":  {
+                      "removedPixels":  223877,
+                      "refinedPixels":  3861,
+                      "regions":  [
+                                      {
+                                          "label":  2,
+                                          "area":  260,
+                                          "bounds":  [
+                                                         427,
+                                                         215,
+                                                         8,
+                                                         43
+                                                     ],
+                                          "removed":  true
+                                      },
+                                      {
+                                          "label":  3,
+                                          "area":  209,
+                                          "bounds":  [
+                                                         307,
+                                                         237,
+                                                         19,
+                                                         28
+                                                     ],
+                                          "removed":  true
+                                      },
+                                      {
+                                          "label":  5,
+                                          "area":  163,
+                                          "bounds":  [
+                                                         307,
+                                                         289,
+                                                         12,
+                                                         33
+                                                     ],
+                                          "removed":  true
+                                      },
+                                      {
+                                          "label":  6,
+                                          "area":  217,
+                                          "bounds":  [
+                                                         382,
+                                                         289,
+                                                         10,
+                                                         45
+                                                     ],
+                                          "removed":  true
+                                      },
+                                      {
+                                          "label":  7,
+                                          "area":  4,
+                                          "bounds":  [
+                                                         374,
+                                                         323,
+                                                         3,
+                                                         2
+                                                     ],
+                                          "removed":  true
+                                      },
+                                      {
+                                          "label":  8,
+                                          "area":  12,
+                                          "bounds":  [
+                                                         326,
+                                                         325,
+                                                         5,
+                                                         5
+                                                     ],
+                                          "removed":  true
+                                      }
+                                  ]
+                  },
+        "offset":  [
+                       0,
+                       4
+                   ]
+    },
+    {
+        "id":  "normal-4",
+        "source":  "eating-behaviour-slow-spritesheet.jpg",
+        "output":  "frames/normal-4.png",
+        "crop":  [
+                     688,
+                     384,
+                     688,
+                     384
+                 ],
+        "stats":  {
+                      "removedPixels":  224913,
+                      "refinedPixels":  3793,
+                      "regions":  [
+                                      {
+                                          "label":  2,
+                                          "area":  29,
+                                          "bounds":  [
+                                                         343,
+                                                         186,
+                                                         7,
+                                                         6
+                                                     ],
+                                          "removed":  false
+                                      },
+                                      {
+                                          "label":  3,
+                                          "area":  9,
+                                          "bounds":  [
+                                                         332,
+                                                         190,
+                                                         6,
+                                                         2
+                                                     ],
+                                          "removed":  false
+                                      },
+                                      {
+                                          "label":  5,
+                                          "area":  233,
+                                          "bounds":  [
+                                                         424,
+                                                         216,
+                                                         8,
+                                                         42
+                                                     ],
+                                          "removed":  true
+                                      },
+                                      {
+                                          "label":  6,
+                                          "area":  214,
+                                          "bounds":  [
+                                                         307,
+                                                         236,
+                                                         20,
+                                                         28
+                                                     ],
+                                          "removed":  true
+                                      },
+                                      {
+                                          "label":  8,
+                                          "area":  4,
+                                          "bounds":  [
+                                                         308,
+                                                         275,
+                                                         1,
+                                                         4
+                                                     ],
+                                          "removed":  false
+                                      },
+                                      {
+                                          "label":  9,
+                                          "area":  158,
+                                          "bounds":  [
+                                                         382,
+                                                         289,
+                                                         7,
+                                                         43
+                                                     ],
+                                          "removed":  true
+                                      },
+                                      {
+                                          "label":  10,
+                                          "area":  151,
+                                          "bounds":  [
+                                                         307,
+                                                         291,
+                                                         12,
+                                                         31
+                                                     ],
+                                          "removed":  true
+                                      },
+                                      {
+                                          "label":  11,
+                                          "area":  11,
+                                          "bounds":  [
+                                                         325,
+                                                         324,
+                                                         5,
+                                                         5
+                                                     ],
+                                          "removed":  true
+                                      },
+                                      {
+                                          "label":  12,
+                                          "area":  3,
+                                          "bounds":  [
+                                                         373,
+                                                         324,
+                                                         3,
+                                                         1
+                                                     ],
+                                          "removed":  true
+                                      }
+                                  ]
+                  },
+        "offset":  [
+                       0,
+                       4
+                   ]
+    },
+    {
+        "id":  "fast-1",
+        "source":  "eating-behaviour-fast-spritesheet.jpg",
+        "output":  "frames/fast-1.png",
+        "crop":  [
+                     0,
+                     0,
+                     688,
+                     384
+                 ],
+        "stats":  {
+                      "removedPixels":  224455,
+                      "refinedPixels":  3831,
+                      "regions":  [
+                                      {
+                                          "label":  2,
+                                          "area":  340,
+                                          "bounds":  [
+                                                         309,
+                                                         179,
+                                                         36,
+                                                         15
+                                                     ],
+                                          "removed":  true
+                                      },
+                                      {
+                                          "label":  3,
+                                          "area":  256,
+                                          "bounds":  [
+                                                         424,
+                                                         225,
+                                                         9,
+                                                         40
+                                                     ],
+                                          "removed":  true
+                                      },
+                                      {
+                                          "label":  4,
+                                          "area":  617,
+                                          "bounds":  [
+                                                         296,
+                                                         243,
+                                                         25,
+                                                         84
+                                                     ],
+                                          "removed":  true
+                                      },
+                                      {
+                                          "label":  5,
+                                          "area":  150,
+                                          "bounds":  [
+                                                         380,
+                                                         297,
+                                                         6,
+                                                         31
+                                                     ],
+                                          "removed":  true
+                                      }
+                                  ]
+                  },
+        "offset":  [
+                       0,
+                       0
+                   ]
+    },
+    {
+        "id":  "fast-2",
+        "source":  "eating-behaviour-fast-spritesheet.jpg",
+        "output":  "frames/fast-2.png",
+        "crop":  [
+                     688,
+                     0,
+                     688,
+                     384
+                 ],
+        "stats":  {
+                      "removedPixels":  223449,
+                      "refinedPixels":  3152,
+                      "regions":  [
+                                      {
+                                          "label":  3,
+                                          "area":  294,
+                                          "bounds":  [
+                                                         422,
+                                                         222,
+                                                         10,
+                                                         43
+                                                     ],
+                                          "removed":  true
+                                      },
+                                      {
+                                          "label":  4,
+                                          "area":  109,
+                                          "bounds":  [
+                                                         306,
+                                                         244,
+                                                         15,
+                                                         14
+                                                     ],
+                                          "removed":  true
+                                      },
+                                      {
+                                          "label":  5,
+                                          "area":  31,
+                                          "bounds":  [
+                                                         383,
+                                                         301,
+                                                         3,
+                                                         15
+                                                     ],
+                                          "removed":  true
+                                      },
+                                      {
+                                          "label":  6,
+                                          "area":  26,
+                                          "bounds":  [
+                                                         305,
+                                                         307,
+                                                         4,
+                                                         15
+                                                     ],
+                                          "removed":  true
+                                      }
+                                  ]
+                  },
+        "offset":  [
+                       -1,
+                       0
+                   ]
+    },
+    {
+        "id":  "fast-3",
+        "source":  "eating-behaviour-fast-spritesheet.jpg",
+        "output":  "frames/fast-3.png",
+        "crop":  [
+                     0,
+                     384,
+                     688,
+                     384
+                 ],
+        "stats":  {
+                      "removedPixels":  223889,
+                      "refinedPixels":  3849,
+                      "regions":  [
+                                      {
+                                          "label":  2,
+                                          "area":  254,
+                                          "bounds":  [
+                                                         427,
+                                                         214,
+                                                         9,
+                                                         44
+                                                     ],
+                                          "removed":  true
+                                      },
+                                      {
+                                          "label":  3,
+                                          "area":  202,
+                                          "bounds":  [
+                                                         307,
+                                                         237,
+                                                         19,
+                                                         28
+                                                     ],
+                                          "removed":  true
+                                      },
+                                      {
+                                          "label":  4,
+                                          "area":  204,
+                                          "bounds":  [
+                                                         382,
+                                                         291,
+                                                         10,
+                                                         43
+                                                     ],
+                                          "removed":  true
+                                      },
+                                      {
+                                          "label":  6,
+                                          "area":  127,
+                                          "bounds":  [
+                                                         307,
+                                                         296,
+                                                         11,
+                                                         26
+                                                     ],
+                                          "removed":  true
+                                      },
+                                      {
+                                          "label":  7,
+                                          "area":  7,
+                                          "bounds":  [
+                                                         325,
+                                                         324,
+                                                         4,
+                                                         4
+                                                     ],
+                                          "removed":  true
+                                      },
+                                      {
+                                          "label":  8,
+                                          "area":  3,
+                                          "bounds":  [
+                                                         329,
+                                                         328,
+                                                         2,
+                                                         2
+                                                     ],
+                                          "removed":  false
+                                      }
+                                  ]
+                  },
+        "offset":  [
+                       0,
+                       4
+                   ]
+    },
+    {
+        "id":  "fast-4",
+        "source":  "eating-behaviour-fast-spritesheet.jpg",
+        "output":  "frames/fast-4.png",
+        "crop":  [
+                     688,
+                     384,
+                     688,
+                     384
+                 ],
+        "stats":  {
+                      "removedPixels":  224725,
+                      "refinedPixels":  3622,
+                      "regions":  [
+                                      {
+                                          "label":  2,
+                                          "area":  124,
+                                          "bounds":  [
+                                                         336,
+                                                         177,
+                                                         11,
+                                                         15
+                                                     ],
+                                          "removed":  true
+                                      },
+                                      {
+                                          "label":  3,
+                                          "area":  7,
+                                          "bounds":  [
+                                                         316,
+                                                         188,
+                                                         5,
+                                                         2
+                                                     ],
+                                          "removed":  false
+                                      },
+                                      {
+                                          "label":  4,
+                                          "area":  221,
+                                          "bounds":  [
+                                                         424,
+                                                         217,
+                                                         8,
+                                                         40
+                                                     ],
+                                          "removed":  true
+                                      },
+                                      {
+                                          "label":  5,
+                                          "area":  186,
+                                          "bounds":  [
+                                                         307,
+                                                         236,
+                                                         18,
+                                                         28
+                                                     ],
+                                          "removed":  true
+                                      },
+                                      {
+                                          "label":  6,
+                                          "area":  114,
+                                          "bounds":  [
+                                                         308,
+                                                         296,
+                                                         11,
+                                                         26
+                                                     ],
+                                          "removed":  true
+                                      },
+                                      {
+                                          "label":  7,
+                                          "area":  129,
+                                          "bounds":  [
+                                                         382,
+                                                         296,
+                                                         7,
+                                                         35
+                                                     ],
+                                          "removed":  true
+                                      },
+                                      {
+                                          "label":  8,
+                                          "area":  3,
+                                          "bounds":  [
+                                                         325,
+                                                         324,
+                                                         2,
+                                                         2
+                                                     ],
+                                          "removed":  true
+                                      },
+                                      {
+                                          "label":  9,
+                                          "area":  3,
+                                          "bounds":  [
+                                                         373,
+                                                         324,
+                                                         3,
+                                                         1
+                                                     ],
+                                          "removed":  true
+                                      }
+                                  ]
+                  },
+        "offset":  [
+                       0,
+                       4
+                   ]
+    },
+    {
+        "id":  "talking-1",
+        "source":  "eating-behaviour-talking-spritesheet.jpg",
+        "output":  "frames/talking-1.png",
+        "crop":  [
+                     0,
+                     0,
+                     688,
+                     384
+                 ],
+        "stats":  {
+                      "removedPixels":  200258,
+                      "refinedPixels":  6060,
+                      "regions":  [
+                                      {
+                                          "label":  2,
+                                          "area":  12,
+                                          "bounds":  [
+                                                         405,
+                                                         194,
+                                                         8,
+                                                         2
+                                                     ],
+                                          "removed":  false
+                                      },
+                                      {
+                                          "label":  3,
+                                          "area":  7,
+                                          "bounds":  [
+                                                         265,
+                                                         199,
+                                                         4,
+                                                         3
+                                                     ],
+                                          "removed":  false
+                                      },
+                                      {
+                                          "label":  4,
+                                          "area":  3,
+                                          "bounds":  [
+                                                         265,
+                                                         209,
+                                                         2,
+                                                         2
+                                                     ],
+                                          "removed":  false
+                                      },
+                                      {
+                                          "label":  5,
+                                          "area":  785,
+                                          "bounds":  [
+                                                         180,
+                                                         221,
+                                                         25,
+                                                         49
+                                                     ],
+                                          "removed":  true
+                                      },
+                                      {
+                                          "label":  6,
+                                          "area":  704,
+                                          "bounds":  [
+                                                         434,
+                                                         238,
+                                                         18,
+                                                         78
+                                                     ],
+                                          "removed":  true
+                                      },
+                                      {
+                                          "label":  7,
+                                          "area":  95,
+                                          "bounds":  [
+                                                         338,
+                                                         248,
+                                                         10,
+                                                         10
+                                                     ],
+                                          "removed":  true
+                                      },
+                                      {
+                                          "label":  8,
+                                          "area":  438,
+                                          "bounds":  [
+                                                         408,
+                                                         278,
+                                                         12,
+                                                         45
+                                                     ],
+                                          "removed":  true
+                                      },
+                                      {
+                                          "label":  9,
+                                          "area":  377,
+                                          "bounds":  [
+                                                         362,
+                                                         282,
+                                                         8,
+                                                         52
+                                                     ],
+                                          "removed":  true
+                                      },
+                                      {
+                                          "label":  10,
+                                          "area":  285,
+                                          "bounds":  [
+                                                         265,
+                                                         292,
+                                                         9,
+                                                         38
+                                                     ],
+                                          "removed":  true
+                                      },
+                                      {
+                                          "label":  11,
+                                          "area":  185,
+                                          "bounds":  [
+                                                         383,
+                                                         296,
+                                                         10,
+                                                         36
+                                                     ],
+                                          "removed":  true
+                                      }
+                                  ]
+                  },
+        "offset":  [
+                       0,
+                       0
+                   ]
+    },
+    {
+        "id":  "talking-2",
+        "source":  "eating-behaviour-talking-spritesheet.jpg",
+        "output":  "frames/talking-2.png",
+        "crop":  [
+                     688,
+                     0,
+                     688,
+                     384
+                 ],
+        "stats":  {
+                      "removedPixels":  200049,
+                      "refinedPixels":  6030,
+                      "regions":  [
+                                      {
+                                          "label":  2,
+                                          "area":  14,
+                                          "bounds":  [
+                                                         349,
+                                                         174,
+                                                         3,
+                                                         10
+                                                     ],
+                                          "removed":  false
+                                      },
+                                      {
+                                          "label":  4,
+                                          "area":  4,
+                                          "bounds":  [
+                                                         435,
+                                                         183,
+                                                         3,
+                                                         2
+                                                     ],
+                                          "removed":  false
+                                      },
+                                      {
+                                          "label":  6,
+                                          "area":  9,
+                                          "bounds":  [
+                                                         401,
+                                                         194,
+                                                         8,
+                                                         2
+                                                     ],
+                                          "removed":  false
+                                      },
+                                      {
+                                          "label":  9,
+                                          "area":  814,
+                                          "bounds":  [
+                                                         182,
+                                                         220,
+                                                         25,
+                                                         51
+                                                     ],
+                                          "removed":  true
+                                      },
+                                      {
+                                          "label":  10,
+                                          "area":  467,
+                                          "bounds":  [
+                                                         436,
+                                                         238,
+                                                         18,
+                                                         76
+                                                     ],
+                                          "removed":  true
+                                      },
+                                      {
+                                          "label":  11,
+                                          "area":  46,
+                                          "bounds":  [
+                                                         340,
+                                                         249,
+                                                         6,
+                                                         9
+                                                     ],
+                                          "removed":  true
+                                      },
+                                      {
+                                          "label":  12,
+                                          "area":  470,
+                                          "bounds":  [
+                                                         411,
+                                                         278,
+                                                         13,
+                                                         45
+                                                     ],
+                                          "removed":  true
+                                      },
+                                      {
+                                          "label":  13,
+                                          "area":  291,
+                                          "bounds":  [
+                                                         267,
+                                                         292,
+                                                         9,
+                                                         39
+                                                     ],
+                                          "removed":  true
+                                      },
+                                      {
+                                          "label":  14,
+                                          "area":  141,
+                                          "bounds":  [
+                                                         387,
+                                                         300,
+                                                         8,
+                                                         32
+                                                     ],
+                                          "removed":  true
+                                      },
+                                      {
+                                          "label":  15,
+                                          "area":  29,
+                                          "bounds":  [
+                                                         236,
+                                                         315,
+                                                         3,
+                                                         15
+                                                     ],
+                                          "removed":  true
+                                      },
+                                      {
+                                          "label":  16,
+                                          "area":  3,
+                                          "bounds":  [
+                                                         283,
+                                                         334,
+                                                         2,
+                                                         2
+                                                     ],
+                                          "removed":  true
+                                      },
+                                      {
+                                          "label":  18,
+                                          "area":  7,
+                                          "bounds":  [
+                                                         283,
+                                                         337,
+                                                         3,
+                                                         4
+                                                     ],
+                                          "removed":  true
+                                      }
+                                  ]
+                  },
+        "offset":  [
+                       -1,
+                       0
+                   ]
+    },
+    {
+        "id":  "talking-3",
+        "source":  "eating-behaviour-talking-spritesheet.jpg",
+        "output":  "frames/talking-3.png",
+        "crop":  [
+                     0,
+                     384,
+                     688,
+                     384
+                 ],
+        "stats":  {
+                      "removedPixels":  201522,
+                      "refinedPixels":  5914,
+                      "regions":  [
+                                      {
+                                          "label":  2,
+                                          "area":  27,
+                                          "bounds":  [
+                                                         266,
+                                                         194,
+                                                         6,
+                                                         7
+                                                     ],
+                                          "removed":  false
+                                      },
+                                      {
+                                          "label":  3,
+                                          "area":  769,
+                                          "bounds":  [
+                                                         181,
+                                                         212,
+                                                         25,
+                                                         51
+                                                     ],
+                                          "removed":  true
+                                      },
+                                      {
+                                          "label":  4,
+                                          "area":  461,
+                                          "bounds":  [
+                                                         423,
+                                                         232,
+                                                         15,
+                                                         76
+                                                     ],
+                                          "removed":  true
+                                      },
+                                      {
+                                          "label":  5,
+                                          "area":  112,
+                                          "bounds":  [
+                                                         337,
+                                                         239,
+                                                         15,
+                                                         10
+                                                     ],
+                                          "removed":  true
+                                      },
+                                      {
+                                          "label":  7,
+                                          "area":  226,
+                                          "bounds":  [
+                                                         401,
+                                                         273,
+                                                         11,
+                                                         44
+                                                     ],
+                                          "removed":  true
+                                      },
+                                      {
+                                          "label":  8,
+                                          "area":  387,
+                                          "bounds":  [
+                                                         369,
+                                                         276,
+                                                         12,
+                                                         48
+                                                     ],
+                                          "removed":  true
+                                      },
+                                      {
+                                          "label":  9,
+                                          "area":  4,
+                                          "bounds":  [
+                                                         272,
+                                                         288,
+                                                         1,
+                                                         4
+                                                     ],
+                                          "removed":  false
+                                      },
+                                      {
+                                          "label":  10,
+                                          "area":  240,
+                                          "bounds":  [
+                                                         256,
+                                                         296,
+                                                         32,
+                                                         47
+                                                     ],
+                                          "removed":  true
+                                      }
+                                  ]
+                  },
+        "offset":  [
+                       0,
+                       1
+                   ]
+    },
+    {
+        "id":  "talking-4",
+        "source":  "eating-behaviour-talking-spritesheet.jpg",
+        "output":  "frames/talking-4.png",
+        "crop":  [
+                     688,
+                     384,
+                     688,
+                     384
+                 ],
+        "stats":  {
+                      "removedPixels":  201078,
+                      "refinedPixels":  5817,
+                      "regions":  [
+                                      {
+                                          "label":  2,
+                                          "area":  7,
+                                          "bounds":  [
+                                                         350,
+                                                         168,
+                                                         2,
+                                                         5
+                                                     ],
+                                          "removed":  false
+                                      },
+                                      {
+                                          "label":  3,
+                                          "area":  11,
+                                          "bounds":  [
+                                                         245,
+                                                         170,
+                                                         4,
+                                                         5
+                                                     ],
+                                          "removed":  false
+                                      },
+                                      {
+                                          "label":  4,
+                                          "area":  38,
+                                          "bounds":  [
+                                                         427,
+                                                         178,
+                                                         11,
+                                                         7
+                                                     ],
+                                          "removed":  true
+                                      },
+                                      {
+                                          "label":  10,
+                                          "area":  43,
+                                          "bounds":  [
+                                                         262,
+                                                         194,
+                                                         6,
+                                                         10
+                                                     ],
+                                          "removed":  true
+                                      },
+                                      {
+                                          "label":  11,
+                                          "area":  744,
+                                          "bounds":  [
+                                                         177,
+                                                         212,
+                                                         23,
+                                                         51
+                                                     ],
+                                          "removed":  true
+                                      },
+                                      {
+                                          "label":  12,
+                                          "area":  6,
+                                          "bounds":  [
+                                                         431,
+                                                         230,
+                                                         3,
+                                                         3
+                                                     ],
+                                          "removed":  false
+                                      },
+                                      {
+                                          "label":  13,
+                                          "area":  86,
+                                          "bounds":  [
+                                                         339,
+                                                         239,
+                                                         12,
+                                                         10
+                                                     ],
+                                          "removed":  true
+                                      },
+                                      {
+                                          "label":  16,
+                                          "area":  803,
+                                          "bounds":  [
+                                                         399,
+                                                         271,
+                                                         19,
+                                                         51
+                                                     ],
+                                          "removed":  true
+                                      },
+                                      {
+                                          "label":  17,
+                                          "area":  144,
+                                          "bounds":  [
+                                                         377,
+                                                         284,
+                                                         6,
+                                                         40
+                                                     ],
+                                          "removed":  true
+                                      },
+                                      {
+                                          "label":  18,
+                                          "area":  247,
+                                          "bounds":  [
+                                                         251,
+                                                         285,
+                                                         20,
+                                                         44
+                                                     ],
+                                          "removed":  true
+                                      },
+                                      {
+                                          "label":  23,
+                                          "area":  3,
+                                          "bounds":  [
+                                                         293,
+                                                         322,
+                                                         2,
+                                                         2
+                                                     ],
+                                          "removed":  true
+                                      }
+                                  ]
+                  },
+        "offset":  [
+                       -1,
+                       0
+                   ]
+    },
+    {
+        "id":  "running-1",
+        "source":  "eating-behaviour-running-spritesheet.jpg",
+        "output":  "frames/running-1.png",
+        "crop":  [
+                     0,
+                     0,
+                     688,
+                     384
+                 ],
+        "stats":  {
+                      "removedPixels":  238290,
+                      "refinedPixels":  2253,
+                      "regions":  [
+                                      {
+                                          "label":  2,
+                                          "area":  726,
+                                          "bounds":  [
+                                                         415,
+                                                         178,
+                                                         23,
+                                                         52
+                                                     ],
+                                          "removed":  true
+                                      }
+                                  ]
+                  },
+        "offset":  [
+                       0,
+                       0
+                   ]
+    },
+    {
+        "id":  "running-2",
+        "source":  "eating-behaviour-running-spritesheet.jpg",
+        "output":  "frames/running-2.png",
+        "crop":  [
+                     688,
+                     0,
+                     688,
+                     384
+                 ],
+        "stats":  {
+                      "removedPixels":  241472,
+                      "refinedPixels":  1628,
+                      "regions":  [
+                                      {
+                                          "label":  2,
+                                          "area":  69,
+                                          "bounds":  [
+                                                         313,
+                                                         216,
+                                                         7,
+                                                         13
+                                                     ],
+                                          "removed":  true
+                                      }
+                                  ]
+                  },
+        "offset":  [
+                       24,
+                       0
+                   ]
+    },
+    {
+        "id":  "running-3",
+        "source":  "eating-behaviour-running-spritesheet.jpg",
+        "output":  "frames/running-3.png",
+        "crop":  [
+                     0,
+                     384,
+                     688,
+                     384
+                 ],
+        "stats":  {
+                      "removedPixels":  239910,
+                      "refinedPixels":  2195,
+                      "regions":  [
+
+                                  ]
+                  },
+        "offset":  [
+                       8,
+                       0
+                   ]
+    },
+    {
+        "id":  "running-4",
+        "source":  "eating-behaviour-running-spritesheet.jpg",
+        "output":  "frames/running-4.png",
+        "crop":  [
+                     688,
+                     384,
+                     688,
+                     384
+                 ],
+        "stats":  {
+                      "removedPixels":  240543,
+                      "refinedPixels":  1893,
+                      "regions":  [
+                                      {
+                                          "label":  6,
+                                          "area":  3,
+                                          "bounds":  [
+                                                         335,
+                                                         272,
+                                                         1,
+                                                         3
+                                                     ],
+                                          "removed":  false
+                                      },
+                                      {
+                                          "label":  7,
+                                          "area":  3,
+                                          "bounds":  [
+                                                         334,
+                                                         276,
+                                                         1,
+                                                         3
+                                                     ],
+                                          "removed":  false
+                                      }
+                                  ]
+                  },
+        "offset":  [
+                       14,
+                       0
+                   ]
+    },
+    {
+        "id":  "jumping-1",
+        "source":  "eating-behaviour-jumping-spritesheet.jpg",
+        "output":  "frames/jumping-1.png",
+        "crop":  [
+                     0,
+                     0,
+                     688,
+                     384
+                 ],
+        "stats":  {
+                      "removedPixels":  242046,
+                      "refinedPixels":  1630,
+                      "regions":  [
+
+                                  ]
+                  },
+        "offset":  [
+                       0,
+                       0
+                   ]
+    },
+    {
+        "id":  "jumping-2",
+        "source":  "eating-behaviour-jumping-spritesheet.jpg",
+        "output":  "frames/jumping-2.png",
+        "crop":  [
+                     688,
+                     0,
+                     688,
+                     384
+                 ],
+        "stats":  {
+                      "removedPixels":  241520,
+                      "refinedPixels":  2028,
+                      "regions":  [
+                                      {
+                                          "label":  2,
+                                          "area":  36,
+                                          "bounds":  [
+                                                         323,
+                                                         130,
+                                                         10,
+                                                         5
+                                                     ],
+                                          "removed":  true
+                                      }
+                                  ]
+                  },
+        "offset":  [
+                       0,
+                       0
+                   ]
+    },
+    {
+        "id":  "jumping-3",
+        "source":  "eating-behaviour-jumping-spritesheet.jpg",
+        "output":  "frames/jumping-3.png",
+        "crop":  [
+                     0,
+                     384,
+                     688,
+                     384
+                 ],
+        "stats":  {
+                      "removedPixels":  242160,
+                      "refinedPixels":  1744,
+                      "regions":  [
+                                      {
+                                          "label":  2,
+                                          "area":  12,
+                                          "bounds":  [
+                                                         330,
+                                                         123,
+                                                         7,
+                                                         2
+                                                     ],
+                                          "removed":  false
+                                      }
+                                  ]
+                  },
+        "offset":  [
+                       0,
+                       0
+                   ]
+    },
+    {
+        "id":  "jumping-4",
+        "source":  "eating-behaviour-jumping-spritesheet.jpg",
+        "output":  "frames/jumping-4.png",
+        "crop":  [
+                     688,
+                     384,
+                     688,
+                     384
+                 ],
+        "stats":  {
+                      "removedPixels":  240539,
+                      "refinedPixels":  1968,
+                      "regions":  [
+                                      {
+                                          "label":  2,
+                                          "area":  24,
+                                          "bounds":  [
+                                                         321,
+                                                         155,
+                                                         8,
+                                                         4
+                                                     ],
+                                          "removed":  false
+                                      },
+                                      {
+                                          "label":  3,
+                                          "area":  8,
+                                          "bounds":  [
+                                                         433,
+                                                         241,
+                                                         4,
+                                                         3
+                                                     ],
+                                          "removed":  true
+                                      }
+                                  ]
+                  },
+        "offset":  [
+                       0,
+                       0
+                   ]
+    }
+]
