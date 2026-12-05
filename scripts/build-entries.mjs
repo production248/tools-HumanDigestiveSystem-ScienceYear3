@@ -1,7 +1,7 @@
 import {writeFileSync} from 'node:fs';
 const shell=`
   <div class="page-shell" SHELL_HIDDEN>
-    <script type="module" src="auth-localization.js"></script>
+
     <header class="topbar">
       <div class="brand"><img class="brand-icon" src="edcloud-app-icon.png" width="58" height="58" alt="Edcloud"><div><h1 data-i18n="title">Pengembaraan Sistem Pencernaan</h1><p data-i18n="subtitle">Sains Tahun 3 · Manusia</p></div></div>
       <div class="top-actions">
@@ -51,6 +51,6 @@ const shell=`
   <div class="confetti" id="confetti" aria-hidden="true" hidden></div>`;
 for(const preview of [false,true]) {
   const gate=preview?'':`<section class="auth-gate" id="authGate" role="status" aria-live="polite" aria-atomic="true" aria-labelledby="authTitle"><div class="auth-card"><img src="edcloud-app-icon.png" alt="Edcloud" width="72" height="72"><span class="auth-indicator" aria-hidden="true"></span><h1 id="authTitle">Connecting to EdCloud…</h1><p id="authMessage">Please wait while your secure tool session is verified.</p></div></section>`;
-  writeFileSync(preview?'index-preview.html':'index.html',`<!doctype html>\n<html lang="ms">\n<head>\n  <meta charset="utf-8">\n  <meta name="viewport" content="width=device-width,initial-scale=1">\n  <meta name="theme-color" content="#ffc129">\n  ${preview?'<meta name="robots" content="noindex,nofollow">':''}\n  <meta name="description" content="Edcloud Year 3 interactive digestive system science tool. Bahasa Melayu, 中文, English.">\n  <title>Pengembaraan Sistem Pencernaan · Edcloud</title>\n  <link rel="icon" type="image/png" href="edcloud-app-icon.png">\n  <link rel="apple-touch-icon" href="edcloud-app-icon.png">\n  <link rel="manifest" href="manifest.webmanifest">\n  <link rel="stylesheet" href="css/styles.css">\n  <link rel="stylesheet" href="css/eating.css">\n</head>\n<body>\n${gate}${shell.replace('SHELL_HIDDEN',preview?'':'hidden')}\n  <script src="config.js"></script>\n  <script type="module" src="${preview?'preview-bootstrap.js':'auth-bootstrap.js'}"></script>\n</body>\n</html>\n`);
+  writeFileSync(preview?'index-preview.html':'index.html',`<!doctype html>\n<html lang="ms">\n<head>\n  <meta charset="utf-8">\n  <meta name="viewport" content="width=device-width,initial-scale=1">\n  <meta name="theme-color" content="#ffc129">\n  ${preview?'<meta name="robots" content="noindex,nofollow">':''}\n  <meta name="description" content="Edcloud Year 3 interactive digestive system science tool. Bahasa Melayu, 中文, English.">\n  <title>Pengembaraan Sistem Pencernaan · Edcloud</title>\n  <link rel="icon" type="image/png" href="edcloud-app-icon.png">\n  <link rel="apple-touch-icon" href="edcloud-app-icon.png">\n  <link rel="manifest" data-href="manifest.webmanifest">\n  <link rel="stylesheet" href="css/styles.css">\n  <link rel="stylesheet" href="css/eating.css">\n</head>\n<body>\n${gate}${shell.replace('SHELL_HIDDEN',preview?'':'hidden')}\n  <script src="config.js"></script>\n  <script src="entry-loader.js" data-entry="${preview?'preview-bootstrap.js':'auth-bootstrap.js'}"></script>\n</body>\n</html>\n`);
 }
 console.log('Generated matching production and developer-only preview entries.');

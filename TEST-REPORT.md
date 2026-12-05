@@ -1,4 +1,10 @@
-﻿> 最新素材去背修复的修改范围、100点检查、75张三背景合成及本轮播放结果见 [MATTE-REPAIR-REPORT.md](MATTE-REPAIR-REPORT.md)。下文保留上一轮布局／动画优化记录。
+> 最新五张动作表已重新处理为20帧，过程与验收见 [FRAME-REFRESH-REPORT.md](FRAME-REFRESH-REPORT.md)。
+
+> 2026-12-05 最新透明素材审计及双击入口测试见 [TRANSPARENCY-AUDIT.md](TRANSPARENCY-AUDIT.md)。下文为历史验收记录。
+
+> 最新消化之旅阶段同步修复见 [STAGE-SYNC-REPORT.md](STAGE-SYNC-REPORT.md)。以下记录属于此前各轮验收。
+
+> 最新素材去背修复的修改范围、100点检查、75张三背景合成及本轮播放结果见 [MATTE-REPAIR-REPORT.md](MATTE-REPAIR-REPORT.md)。下文保留上一轮布局／动画优化记录。
 
 # 进食行为模拟器第二轮优化：实际修改与验收
 

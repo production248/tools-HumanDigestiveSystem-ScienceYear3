@@ -41,7 +41,11 @@ public static class EatingMatte {
         int p=y*w+x,k=p*4;double nx=x/(double)units,ny=y/(double)units;
         int b=source[k],g=source[k+1],r=source[k+2],lo=Math.Min(r,Math.Min(g,b)),hi=Math.Max(r,Math.Max(g,b));
         shoeRegion[p]=Within(nx,ny,shoes);protect[p]=shoeRegion[p]||Within(nx,ny,foreground);
-        if(seated){
+        if(!isStatic&&behaviour=="talking"&&Ellipse(nx,ny,395,173,57,42)&&b>r+4&&b>=g-2&&lo<244)protect[p]=true;
+        // Static images retain their reviewed legacy trimap. New action frames
+        // use per-frame food polygons: a broad fixed ellipse can include white
+        // background above a plate when a replacement pose changes the food.
+        if(seated&&isStatic){
           if(behaviour=="talking") {
             double cx=isStatic?284:303,fx=isStatic?412:450;
             if(Ellipse(nx,ny,cx,isStatic?196:205,40,12)||Ellipse(nx,ny,fx,isStatic?185:198,40,12))protect[p]=true;

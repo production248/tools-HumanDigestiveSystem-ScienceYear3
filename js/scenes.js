@@ -1,13 +1,13 @@
 import {overview,scenes} from './scene-manifest.js';
 import {organs,t} from './content.js';
-import {displayedIndex,isReviewing,formFor} from './state.js';
+import {displayedIndex,isReviewing,formFor,journeyView} from './state.js';
 const set=(node,attrs)=>{if(node)for(const [k,v] of Object.entries(attrs))node.setAttribute(k,String(v));};
 const lerp=(a,b,p)=>a+(b-a)*p;
 const clamp=v=>Math.max(0,Math.min(1,v));
 export class SceneRenderer {
   constructor() {this.map=document.querySelector('#bodyMap');this.detail=document.querySelector('#detailStage');this.inset=document.querySelector('#absorptionInset');this.sceneKey='';this.reduced=matchMedia('(prefers-reduced-motion: reduce)').matches;}
   mountMap(onSelect) {
-    this.map.innerHTML=`<svg class="body-svg" viewBox="0 0 420 725" role="group" aria-label="" id="overviewSvg"><defs><filter id="organGlow" x="-60%" y="-60%" width="220%" height="220%"><feDropShadow dx="0" dy="0" stdDeviation="4" flood-color="#ffc129" flood-opacity=".8"/></filter><mask id="dimMask"><rect width="420" height="725" fill="white"/><path id="dimHole" fill="black"/></mask></defs><rect class="body-plate" x="0" y="0" width="420" height="725" rx="24"/><image class="overview-image" href="${overview.source}" width="420" height="725"/><rect class="map-dimmer" width="420" height="725" mask="url(#dimMask)"/><path class="overview-route" id="overviewRoute" d="${overview.route}" pathLength="600" stroke-dasharray="0 600"/>${overview.organs.map((o,i)=>`<path class="hotspot" data-organ="${i}" d="${o.path}" tabindex="0" role="button"/><g class="map-label" data-map-label="${i}"><line x1="${o.label[0]+50}" y1="${o.label[1]+8}" x2="${o.anchor[0]}" y2="${o.anchor[1]}"/><text x="${o.label[0]}" y="${o.label[1]}"></text></g>`).join('')}<circle id="routeMarker" class="route-marker" r="7" hidden/></svg><button id="dropTarget" class="drop-target" type="button" hidden></button>`;
+    this.map.innerHTML=`<svg class="body-svg" viewBox="0 0 420 725" role="group" aria-label="" id="overviewSvg"><defs><filter id="organGlow" x="-60%" y="-60%" width="220%" height="220%"><feDropShadow dx="0" dy="0" stdDeviation="4" flood-color="#ffc129" flood-opacity=".8"/></filter><mask id="dimMask"><rect width="420" height="725" fill="white"/><path id="dimHole" fill="black"/></mask></defs><rect class="body-plate" x="0" y="0" width="420" height="725" rx="24"/><image class="overview-image" href="${overview.source}" width="420" height="725"/><rect class="map-dimmer" width="420" height="725" mask="url(#dimMask)"/><path class="overview-route" id="overviewRoute" d="${overview.stageRoutes.join(' ')}" pathLength="600" stroke-dasharray="0 600"/>${overview.stageRoutes.map((d,i)=>`<path data-stage-path="${i}" d="${d}" fill="none" stroke="none"/>`).join('')}${overview.organs.map((o,i)=>`<path class="hotspot" data-organ="${i}" d="${o.path}" tabindex="0" role="button"/><g class="map-label" data-map-label="${i}"><line x1="${o.label[0]+50}" y1="${o.label[1]+8}" x2="${o.anchor[0]}" y2="${o.anchor[1]}"/><text x="${o.label[0]}" y="${o.label[1]}"></text></g>`).join('')}<circle id="routeMarker" class="route-marker" r="7" hidden/></svg><button id="dropTarget" class="drop-target" type="button" hidden></button>`;
     this.map.querySelectorAll('.hotspot').forEach(node=>{
       node.addEventListener('click',()=>onSelect(Number(node.dataset.organ)));
       node.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();onSelect(Number(node.dataset.organ));}});
@@ -25,7 +25,8 @@ export class SceneRenderer {
     } else {this.inset.hidden=true;this.inset.innerHTML='';}
   }
   update(s,lang,labels) {
-    const index=displayedIndex(s),review=isReviewing(s),scene=scenes[index];
+    const view=journeyView(s),index=view.currentStage,review=isReviewing(s),scene=scenes[index];
+    this.map.dataset.stage=String(index);this.detail.dataset.stage=String(index);
     const key=`${index}-${s.fed}`;if(this.sceneKey!==key)this.mountDetail(index,s.fed);
     const organ=organs[index];this.svg.setAttribute('aria-label',organ.name(lang));
     this.map.querySelector('#overviewSvg').setAttribute('aria-label',t('overview',lang));
@@ -36,11 +37,13 @@ export class SceneRenderer {
     });
     this.map.querySelectorAll('.map-label').forEach((node,i)=>{node.style.display=labels?'':'none';node.querySelector('text').textContent=organs[i].name(lang);});
     const route=this.map.querySelector('#overviewRoute');
-    const fractions=[0,.08,.37,.52,.73,.95,1];
-    const routeP=s.completed?1:s.fed?lerp(fractions[s.stageIndex],fractions[s.stageIndex+1],s.progress):0;
-    set(route,{'stroke-dasharray':`${600*routeP} 600`});
+    const paths=[...this.map.querySelectorAll('[data-stage-path]')],lengths=paths.map(p=>p.getTotalLength());
+    const travelled=s.completed&&!review?lengths.reduce((a,b)=>a+b,0):s.fed?lengths.slice(0,index).reduce((a,b)=>a+b,0)+lengths[index]*view.progress:0;
+    const total=lengths.reduce((a,b)=>a+b,0);
+    set(route,{pathLength:total,'stroke-dasharray':`${travelled} ${total}`});
     const marker=this.map.querySelector('#routeMarker');marker.toggleAttribute('hidden',!s.fed||s.completed||review);
-    if(routeP>0){const point=route.getPointAtLength(route.getTotalLength()*routeP);set(marker,{cx:point.x,cy:point.y});}
+    const markerPoint=paths[index].getPointAtLength(lengths[index]*view.progress);
+    set(marker,{cx:markerPoint.x,cy:markerPoint.y,'data-stage':index});
     this.nodes.sceneOverlay.toggleAttribute('hidden',!s.fed);
     const drop=this.map.querySelector('#dropTarget');drop.hidden=s.fed;drop.textContent=t('drop',lang);drop.setAttribute('aria-label',t('feed',lang));
     if(!s.fed) return;

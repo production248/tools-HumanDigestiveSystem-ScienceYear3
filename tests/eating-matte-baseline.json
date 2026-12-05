@@ -1,18 +1,18 @@
-﻿{
+{
     "auth-localization.js":  "50231e65f81e28e001d9a56199d3218c9cfcbfddb8d05015bfa3bab8cddeb926",
     "preview-bootstrap.js":  "0fb0ea3bd602174cbe220964de9dc35bc2a389e1d1c08a752a8f4413ce9cb63a",
     "auth-bootstrap.js":  "0279bd62050a0f61f863e002feec52d35580ae93c33ed92d2a663d08af5b4f41",
-    "js/eating-scenes.js":  "9e5ad14ac89acdb75c9aa043da36f61eb72b6efb9008b5060b14ff6aec8d1cf2",
+    "js/eating-scenes.js":  "b0d238a0d7034fc8ca4bdcacefa22c6ad22e6cf3408bdcae5f829cbfdaf04408",
     "edcloud-app-icon.png":  "c36f96800d6c6e29a9712d44fe5efc2f7a637badc573ac2f61ab79603dc9760a",
-    "js/state.js":  "8388a51503623e3dcd70ea8a0b27045c10dce2437cf8e329dde4a5411d8f2cfa",
+    "js/state.js":  "0913dc1871e9becc73a3465db1be446a0eb011bd9bdbc666e8701b637d9d0950",
     "js/audio.js":  "80a119653f958328b7bfe18e726d324e329f1a014e03156196759a6262132688",
     "js/eating-content.js":  "8f179455aff79ccbdb82189990e298509c617902c894a772e0fab6f3b3757802",
     "js/eating-timeline.js":  "53eb1e418b43159430fa8974e38984cb59ae2f3eaff3a2b7588d541085ecd4da",
-    "index.html":  "1277707176ca67fd528a41b08bd3e3476e8827abbbde1d4f3ffb04c378ebb4ed",
+    "index.html":  "0a488e0b46b7032ed7bba18373632badf0662a74719f13f57afa416bbf19ff89",
     "config.js":  "af6089baca763d7e2c1629e7b3b1a8c5ba9b2e3fda5200b711659e37deab4953",
     "css/eating.css":  "1ba4696b269d3a4713c1dede77fb662b34382f42f5a95f0ea0d02fe22e456a09",
-    "js/scene-manifest.js":  "227a2aa615948aeee3956258aa8ed50f074c558fdf281754e166168637d21621",
-    "index-preview.html":  "62b5e9bb7446ac016eb42e894aeb3282e337653fbb2c78ecb50d99cd4a9768db",
+    "js/scene-manifest.js":  "443d9ee4ea672d91fb360841169ba964d8091cceed5f382b4691b73e77a6eb96",
+    "index-preview.html":  "e8cc1a383c7cbf0a055e3012d5fcae522adbb0381910a601fbc80eab33127a12",
     "js/eating.js":  "8f525e2bddd48430d4ce0859e67f30940308a4011b39d4a0c7e34917ab7a7266",
     "js/content.js":  "c0b2abe12433a97e65a7655c9b05233208d1b4e87a41a1173575143c8fad92b1",
     "edcloud-tool-auth.js":  "bdc3c65f5bd5b596ce8259fbbe323b90e30203642d4345983b7204eace6df761",
@@ -20,6 +20,6 @@
     "app.js":  "aa3d805143861d673810338fde653d95b8b07bfa166e88947a2c3bd4aa23ae51",
     "manifest.webmanifest":  "bd797082b9e6e4454f36bc0215c49eb3d71fa788d006096462759f29f99dc8c5",
     "shared-components-loader.js":  "455f9d441d9e3ab34822140ae221395b871da97d6f75464b6d22b452287093e1",
-    "js/scenes.js":  "a85b119cd9ecb3bcccd825b9639c06c654885eed4e6ef27353eccc32501920a5",
-    "js/app.js":  "59a11bcc14f4027575efb384d15fc433766e9795b443786f0d1f2312c586ab84"
+    "js/scenes.js":  "362ea003841860aa1ca34b7f798b24adf294b1c058ffccac59b3abab312a07bc",
+    "js/app.js":  "f94cc96b8c5c583f538551d57e757d19548f8ae2b0535d93451642fcec6ef0e2"
 }

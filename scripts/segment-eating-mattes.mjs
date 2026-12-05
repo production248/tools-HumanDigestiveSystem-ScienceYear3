@@ -15,6 +15,7 @@ const require=createRequire(import.meta.url),cv=require(resolve(process.argv[2]|
 await new Promise(resolve=>{if(cv.Mat)resolve();else cv.onRuntimeInitialized=resolve;});
 const inputRoot=process.argv[3]||'.tools/matte-candidate',outputRoot=process.argv[4]||'.tools/graph-masks';mkdirSync(outputRoot,{recursive:true});
 for(const asset of config){
+  if(process.argv.includes('--frames-only')&&asset.id.endsWith('-static'))continue;
   const [, ,width,height]=asset.crop,bytes=readFileSync(`${inputRoot}/${asset.id}.rgb`),initial=readFileSync(`${inputRoot}/${asset.id}.trimap`);
   const rgb=cv.matFromArray(height,width,cv.CV_8UC3,bytes),mask=cv.matFromArray(height,width,cv.CV_8UC1,initial),bg=new cv.Mat(),fg=new cv.Mat();
   cv.setRNGSeed(1973);cv.grabCut(rgb,mask,new cv.Rect(0,0,1,1),bg,fg,4,cv.GC_INIT_WITH_MASK);
