@@ -1,5 +1,5 @@
-import {t,organs,languages} from './content.js';
-import {initialState,reduce,needsFrame,displayedIndex,isReviewing} from './state.js';
+﻿import {t,organs,languages} from './content.js';
+import {initialState,reduce,needsFrame,displayedIndex,isReviewing,journeyView} from './state.js';
 import {SceneRenderer} from './scenes.js';
 import {AudioEngine} from './audio.js';
 import {EatingSimulator} from './eating.js';
@@ -39,9 +39,9 @@ function dispatch(action,fromFrame=false) {
   if(activeTab!=='journey')return;
   if(guideActive&&!['PAUSE','RESUME','HOLD'].includes(action.type))return;
   const before=state;
-  if(['RESET','PREVIOUS','NEXT','PLAYBACK','ORGAN','RETURN_CURRENT'].includes(action.type)) {
+  if(['RESET','SELECT','PREVIOUS','NEXT','PLAYBACK','ORGAN','RETURN_CURRENT'].includes(action.type)) {
     cleanupInteraction();
-    if(action.type==='RESET') {celebrationShown=false;closeSuccess();}
+    if(action.type==='RESET'||action.type==='SELECT') {celebrationShown=false;closeSuccess();}
   }
   state=reduce(state,action);
   if((before.running||before.holding)&&!state.running&&!state.holding&&state.progress<1)audio.stopEffect();
@@ -96,7 +96,7 @@ function render() {
   $('mapCaption').textContent=state.fed?`${tr(isReviewing(state)?'review':'stage')} ${index()+1} / 6 · ${o.name(lang)}`:tr('exploreHint');
   $('viewStatus').textContent=tr(!state.fed?'freeExplore':isReviewing(state)?'review':'currentSimulation');
   $('workspace').classList.toggle('is-reviewing',isReviewing(state));
-  $('foodChoices').querySelectorAll('[data-food]').forEach(n=>{n.classList.toggle('active',n.dataset.food===state.foodSelected);n.setAttribute('aria-pressed',String(n.dataset.food===state.foodSelected));n.disabled=state.fed;n.querySelector('span').textContent=tr(n.dataset.food);n.setAttribute('aria-label',tr(n.dataset.food));});
+  $('foodChoices').querySelectorAll('[data-food]').forEach(n=>{n.classList.toggle('active',n.dataset.food===state.foodSelected);n.setAttribute('aria-pressed',String(n.dataset.food===state.foodSelected));n.disabled=false;n.querySelector('span').textContent=tr(n.dataset.food);n.setAttribute('aria-label',tr(n.dataset.food));});
   $('feedButton').hidden=state.fed;$('feedButton').disabled=state.fed||state.paused;
   const review=isReviewing(state);
   $('instruction').textContent=review?tr('reviewHint'):state.completed?tr('finished'):state.progress===1?tr('readyNext'):!state.fed?tr('dragHint'):o.instruction(lang);
@@ -126,7 +126,7 @@ function render() {
   sharedGuide?.setLanguage(guideLang());
 }
 function renderFrame() {
-  $('stageProgress').value=state.progress;$('progressOutput').textContent=Math.round(state.progress*100)+'%';
+  const view=journeyView(state);$('workspace').dataset.stage=String(view.currentStage);$('stageProgress').value=view.progress;$('progressOutput').textContent=Math.round(view.progress*100)+'%';
   $('foodForm').hidden=!state.fed||isReviewing(state);
   $('foodForm').textContent=tr(state.stageIndex===5||state.stageIndex===4&&state.progress>=.7?'stool':state.foodForm);
   $('actionButton').setAttribute('aria-pressed',String(state.holding||state.running));
@@ -261,5 +261,6 @@ window.addEventListener('blur',()=>{releaseHold();cancelDrag();});
 window.addEventListener('pagehide',()=>{cleanupInteraction();eating.stop();sharedGuide?.destroy?.();});
 // Read-only inspection for meaningful browser acceptance tests; no test bypass
 // or mechanism for mutating progress is exposed by the production application.
-window.DigestiveTool=Object.freeze({getState:()=>({...state,history:[...state.history],viewIndex:index(),lang,sound,labels,activeTab}),getEatingState:()=>eating.getState(),diagnostics:()=>({rafPending:!!raf,eatingRafPending:!!eating.raf,completionCount,fullscreenMode:document.fullscreenElement?'native':viewportFullscreen?'viewport':'none',audioContextState:audio.context?.state??'not-started',musicInstances:audio.music?1:0,musicLooping:audio.music?.loop??false,musicGain:audio.musicGain?.gain.value??0,effectGain:audio.sfxGain?.gain.value??0,effectInstances:audio.effect?1:0,effectPlayCount:audio.playCount,effectsPlayed:[...audio.playedTypes],sharedReady,sharedGuide:!!sharedGuide})});
+window.DigestiveTool=Object.freeze({getState:()=>({...state,history:[...state.history],viewIndex:index(),liveProgress:state.progress,...journeyView(state),lang,sound,labels,activeTab}),getEatingState:()=>eating.getState(),diagnostics:()=>({rafPending:!!raf,eatingRafPending:!!eating.raf,completionCount,fullscreenMode:document.fullscreenElement?'native':viewportFullscreen?'viewport':'none',audioContextState:audio.context?.state??'not-started',musicInstances:audio.music?1:0,musicLooping:audio.music?.loop??false,musicGain:audio.musicGain?.gain.value??0,effectGain:audio.sfxGain?.gain.value??0,effectInstances:audio.effect?1:0,effectPlayCount:audio.playCount,effectsPlayed:[...audio.playedTypes],sharedReady,sharedGuide:!!sharedGuide})});
 render();void initShared();
+

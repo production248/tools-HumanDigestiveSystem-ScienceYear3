@@ -478,39 +478,50 @@
                      384
                  ],
         "stats":  {
-                      "removedPixels":  223835,
-                      "refinedPixels":  3828,
+                      "removedPixels":  224686,
+                      "refinedPixels":  3886,
                       "regions":  [
                                       {
                                           "label":  2,
-                                          "area":  257,
+                                          "area":  22,
+                                          "bounds":  [
+                                                         339,
+                                                         195,
+                                                         7,
+                                                         6
+                                                     ],
+                                          "removed":  false
+                                      },
+                                      {
+                                          "label":  5,
+                                          "area":  294,
                                           "bounds":  [
                                                          424,
-                                                         224,
+                                                         221,
                                                          9,
-                                                         41
+                                                         44
                                                      ],
                                           "removed":  true
                                       },
                                       {
-                                          "label":  3,
-                                          "area":  488,
+                                          "label":  6,
+                                          "area":  483,
                                           "bounds":  [
                                                          296,
                                                          244,
                                                          24,
-                                                         82
+                                                         77
                                                      ],
                                           "removed":  true
                                       },
                                       {
-                                          "label":  4,
-                                          "area":  162,
+                                          "label":  7,
+                                          "area":  402,
                                           "bounds":  [
-                                                         380,
-                                                         296,
-                                                         6,
-                                                         33
+                                                         335,
+                                                         291,
+                                                         11,
+                                                         40
                                                      ],
                                           "removed":  true
                                       }
@@ -532,61 +543,72 @@
                      384
                  ],
         "stats":  {
-                      "removedPixels":  222867,
-                      "refinedPixels":  3293,
+                      "removedPixels":  224741,
+                      "refinedPixels":  3946,
                       "regions":  [
                                       {
                                           "label":  2,
-                                          "area":  282,
+                                          "area":  4,
                                           "bounds":  [
-                                                         422,
-                                                         222,
-                                                         9,
-                                                         43
+                                                         358,
+                                                         107,
+                                                         2,
+                                                         2
                                                      ],
-                                          "removed":  true
+                                          "removed":  false
                                       },
                                       {
                                           "label":  3,
-                                          "area":  107,
+                                          "area":  3,
                                           "bounds":  [
-                                                         306,
-                                                         244,
-                                                         15,
-                                                         14
+                                                         332,
+                                                         204,
+                                                         3,
+                                                         1
                                                      ],
-                                          "removed":  true
-                                      },
-                                      {
-                                          "label":  4,
-                                          "area":  44,
-                                          "bounds":  [
-                                                         384,
-                                                         298,
-                                                         2,
-                                                         24
-                                                     ],
-                                          "removed":  true
+                                          "removed":  false
                                       },
                                       {
                                           "label":  5,
-                                          "area":  26,
+                                          "area":  337,
                                           "bounds":  [
-                                                         306,
-                                                         307,
-                                                         3,
-                                                         15
+                                                         422,
+                                                         215,
+                                                         10,
+                                                         50
                                                      ],
                                           "removed":  true
                                       },
                                       {
                                           "label":  6,
-                                          "area":  6,
+                                          "area":  108,
                                           "bounds":  [
-                                                         369,
-                                                         323,
-                                                         2,
-                                                         3
+                                                         306,
+                                                         244,
+                                                         15,
+                                                         15
+                                                     ],
+                                          "removed":  true
+                                      },
+                                      {
+                                          "label":  7,
+                                          "area":  56,
+                                          "bounds":  [
+                                                         305,
+                                                         302,
+                                                         5,
+                                                         20
+                                                     ],
+                                          "removed":  true
+                                      },
+                                      {
+                                          "label":  8,
+                                          "area":  24,
+                                          "bounds":  [
+                                                         368,
+                                                         319,
+                                                         4,
+                                                         9
                                                      ],
                                           "removed":  true
                                       }
@@ -608,72 +630,61 @@
                      384
                  ],
         "stats":  {
-                      "removedPixels":  223877,
-                      "refinedPixels":  3861,
+                      "removedPixels":  225097,
+                      "refinedPixels":  4117,
                       "regions":  [
                                       {
                                           "label":  2,
-                                          "area":  260,
+                                          "area":  10,
                                           "bounds":  [
-                                                         427,
-                                                         215,
-                                                         8,
-                                                         43
+                                                         361,
+                                                         101,
+                                                         4,
+                                                         4
                                                      ],
-                                          "removed":  true
+                                          "removed":  false
                                       },
                                       {
                                           "label":  3,
-                                          "area":  209,
+                                          "area":  19,
                                           "bounds":  [
-                                                         307,
-                                                         237,
-                                                         19,
-                                                         28
+                                                         299,
+                                                         197,
+                                                         6,
+                                                         5
+                                                     ],
+                                          "removed":  false
+                                      },
+                                      {
+                                          "label":  4,
+                                          "area":  274,
+                                          "bounds":  [
+                                                         427,
+                                                         214,
+                                                         8,
+                                                         44
                                                      ],
                                           "removed":  true
                                       },
                                       {
                                           "label":  5,
-                                          "area":  163,
+                                          "area":  425,
                                           "bounds":  [
                                                          307,
-                                                         289,
-                                                         12,
-                                                         33
+                                                         236,
+                                                         21,
+                                                         84
                                                      ],
                                           "removed":  true
                                       },
                                       {
                                           "label":  6,
-                                          "area":  217,
+                                          "area":  418,
                                           "bounds":  [
-                                                         382,
-                                                         289,
+                                                         343,
+                                                         284,
                                                          10,
                                                          45
-                                                     ],
-                                          "removed":  true
-                                      },
-                                      {
-                                          "label":  7,
-                                          "area":  4,
-                                          "bounds":  [
-                                                         374,
-                                                         323,
-                                                         3,
-                                                         2
-                                                     ],
-                                          "removed":  true
-                                      },
-                                      {
-                                          "label":  8,
-                                          "area":  12,
-                                          "bounds":  [
-                                                         326,
-                                                         325,
-                                                         5,
-                                                         5
                                                      ],
                                           "removed":  true
                                       }
@@ -695,34 +706,34 @@
                      384
                  ],
         "stats":  {
-                      "removedPixels":  224913,
-                      "refinedPixels":  3793,
+                      "removedPixels":  226009,
+                      "refinedPixels":  3993,
                       "regions":  [
                                       {
                                           "label":  2,
-                                          "area":  29,
+                                          "area":  4,
                                           "bounds":  [
-                                                         343,
-                                                         186,
-                                                         7,
-                                                         6
-                                                     ],
-                                          "removed":  false
-                                      },
-                                      {
-                                          "label":  3,
-                                          "area":  9,
-                                          "bounds":  [
-                                                         332,
-                                                         190,
-                                                         6,
+                                                         363,
+                                                         101,
+                                                         3,
                                                          2
                                                      ],
                                           "removed":  false
                                       },
                                       {
-                                          "label":  5,
-                                          "area":  233,
+                                          "label":  3,
+                                          "area":  72,
+                                          "bounds":  [
+                                                         332,
+                                                         183,
+                                                         19,
+                                                         11
+                                                     ],
+                                          "removed":  true
+                                      },
+                                      {
+                                          "label":  4,
+                                          "area":  271,
                                           "bounds":  [
                                                          424,
                                                          216,
@@ -732,68 +743,24 @@
                                           "removed":  true
                                       },
                                       {
-                                          "label":  6,
-                                          "area":  214,
+                                          "label":  5,
+                                          "area":  382,
                                           "bounds":  [
                                                          307,
                                                          236,
                                                          20,
-                                                         28
+                                                         84
                                                      ],
                                           "removed":  true
                                       },
                                       {
-                                          "label":  8,
-                                          "area":  4,
+                                          "label":  6,
+                                          "area":  413,
                                           "bounds":  [
-                                                         308,
-                                                         275,
-                                                         1,
-                                                         4
-                                                     ],
-                                          "removed":  false
-                                      },
-                                      {
-                                          "label":  9,
-                                          "area":  158,
-                                          "bounds":  [
-                                                         382,
-                                                         289,
-                                                         7,
-                                                         43
-                                                     ],
-                                          "removed":  true
-                                      },
-                                      {
-                                          "label":  10,
-                                          "area":  151,
-                                          "bounds":  [
-                                                         307,
-                                                         291,
-                                                         12,
-                                                         31
-                                                     ],
-                                          "removed":  true
-                                      },
-                                      {
-                                          "label":  11,
-                                          "area":  11,
-                                          "bounds":  [
-                                                         325,
-                                                         324,
-                                                         5,
-                                                         5
-                                                     ],
-                                          "removed":  true
-                                      },
-                                      {
-                                          "label":  12,
-                                          "area":  3,
-                                          "bounds":  [
-                                                         373,
-                                                         324,
-                                                         3,
-                                                         1
+                                                         342,
+                                                         284,
+                                                         10,
+                                                         49
                                                      ],
                                           "removed":  true
                                       }
@@ -815,50 +782,83 @@
                      384
                  ],
         "stats":  {
-                      "removedPixels":  224455,
-                      "refinedPixels":  3831,
+                      "removedPixels":  225304,
+                      "refinedPixels":  3912,
                       "regions":  [
                                       {
                                           "label":  2,
-                                          "area":  340,
+                                          "area":  297,
                                           "bounds":  [
-                                                         309,
-                                                         179,
-                                                         36,
-                                                         15
+                                                         310,
+                                                         177,
+                                                         34,
+                                                         22
                                                      ],
                                           "removed":  true
                                       },
                                       {
                                           "label":  3,
-                                          "area":  256,
+                                          "area":  231,
                                           "bounds":  [
                                                          424,
                                                          225,
-                                                         9,
+                                                         8,
                                                          40
                                                      ],
                                           "removed":  true
                                       },
                                       {
                                           "label":  4,
-                                          "area":  617,
+                                          "area":  354,
                                           "bounds":  [
                                                          296,
                                                          243,
-                                                         25,
-                                                         84
+                                                         24,
+                                                         33
                                                      ],
                                           "removed":  true
                                       },
                                       {
                                           "label":  5,
-                                          "area":  150,
+                                          "area":  9,
                                           "bounds":  [
-                                                         380,
                                                          297,
-                                                         6,
+                                                         277,
+                                                         4,
+                                                         4
+                                                     ],
+                                          "removed":  true
+                                      },
+                                      {
+                                          "label":  6,
+                                          "area":  158,
+                                          "bounds":  [
+                                                         296,
+                                                         290,
+                                                         7,
                                                          31
+                                                     ],
+                                          "removed":  true
+                                      },
+                                      {
+                                          "label":  7,
+                                          "area":  382,
+                                          "bounds":  [
+                                                         335,
+                                                         292,
+                                                         12,
+                                                         38
+                                                     ],
+                                          "removed":  true
+                                      },
+                                      {
+                                          "label":  8,
+                                          "area":  428,
+                                          "bounds":  [
+                                                         369,
+                                                         298,
+                                                         17,
+                                                         51
                                                      ],
                                           "removed":  true
                                       }
@@ -880,50 +880,61 @@
                      384
                  ],
         "stats":  {
-                      "removedPixels":  223449,
-                      "refinedPixels":  3152,
+                      "removedPixels":  224356,
+                      "refinedPixels":  3499,
                       "regions":  [
                                       {
                                           "label":  3,
-                                          "area":  294,
+                                          "area":  273,
                                           "bounds":  [
                                                          422,
-                                                         222,
+                                                         223,
                                                          10,
-                                                         43
+                                                         42
                                                      ],
                                           "removed":  true
                                       },
                                       {
                                           "label":  4,
-                                          "area":  109,
+                                          "area":  107,
                                           "bounds":  [
-                                                         306,
+                                                         305,
                                                          244,
-                                                         15,
+                                                         16,
                                                          14
                                                      ],
                                           "removed":  true
                                       },
                                       {
                                           "label":  5,
-                                          "area":  31,
+                                          "area":  37,
                                           "bounds":  [
                                                          383,
-                                                         301,
-                                                         3,
-                                                         15
+                                                         302,
+                                                         4,
+                                                         14
                                                      ],
                                           "removed":  true
                                       },
                                       {
                                           "label":  6,
-                                          "area":  26,
+                                          "area":  11,
                                           "bounds":  [
-                                                         305,
-                                                         307,
+                                                         306,
+                                                         318,
                                                          4,
-                                                         15
+                                                         4
+                                                     ],
+                                          "removed":  true
+                                      },
+                                      {
+                                          "label":  7,
+                                          "area":  95,
+                                          "bounds":  [
+                                                         378,
+                                                         331,
+                                                         9,
+                                                         18
                                                      ],
                                           "removed":  true
                                       }
@@ -945,74 +956,74 @@
                      384
                  ],
         "stats":  {
-                      "removedPixels":  223889,
-                      "refinedPixels":  3849,
+                      "removedPixels":  224589,
+                      "refinedPixels":  3853,
                       "regions":  [
                                       {
                                           "label":  2,
-                                          "area":  254,
+                                          "area":  77,
                                           "bounds":  [
-                                                         427,
-                                                         214,
-                                                         9,
-                                                         44
+                                                         428,
+                                                         215,
+                                                         6,
+                                                         19
                                                      ],
                                           "removed":  true
                                       },
                                       {
                                           "label":  3,
-                                          "area":  202,
+                                          "area":  107,
                                           "bounds":  [
-                                                         307,
-                                                         237,
-                                                         19,
-                                                         28
+                                                         427,
+                                                         236,
+                                                         7,
+                                                         21
                                                      ],
                                           "removed":  true
                                       },
                                       {
                                           "label":  4,
-                                          "area":  204,
-                                          "bounds":  [
-                                                         382,
-                                                         291,
-                                                         10,
-                                                         43
-                                                     ],
-                                          "removed":  true
-                                      },
-                                      {
-                                          "label":  6,
-                                          "area":  127,
+                                          "area":  176,
                                           "bounds":  [
                                                          307,
-                                                         296,
-                                                         11,
+                                                         237,
+                                                         16,
                                                          26
                                                      ],
                                           "removed":  true
                                       },
                                       {
-                                          "label":  7,
-                                          "area":  7,
+                                          "label":  6,
+                                          "area":  354,
                                           "bounds":  [
-                                                         325,
-                                                         324,
-                                                         4,
-                                                         4
+                                                         343,
+                                                         284,
+                                                         10,
+                                                         44
+                                                     ],
+                                          "removed":  true
+                                      },
+                                      {
+                                          "label":  7,
+                                          "area":  520,
+                                          "bounds":  [
+                                                         370,
+                                                         291,
+                                                         22,
+                                                         57
                                                      ],
                                           "removed":  true
                                       },
                                       {
                                           "label":  8,
-                                          "area":  3,
+                                          "area":  56,
                                           "bounds":  [
-                                                         329,
-                                                         328,
-                                                         2,
-                                                         2
+                                                         307,
+                                                         298,
+                                                         5,
+                                                         21
                                                      ],
-                                          "removed":  false
+                                          "removed":  true
                                       }
                                   ]
                   },
@@ -1032,94 +1043,94 @@
                      384
                  ],
         "stats":  {
-                      "removedPixels":  224725,
-                      "refinedPixels":  3622,
+                      "removedPixels":  224986,
+                      "refinedPixels":  3718,
                       "regions":  [
                                       {
                                           "label":  2,
-                                          "area":  124,
+                                          "area":  102,
                                           "bounds":  [
-                                                         336,
-                                                         177,
-                                                         11,
-                                                         15
+                                                         328,
+                                                         176,
+                                                         17,
+                                                         10
                                                      ],
                                           "removed":  true
                                       },
                                       {
                                           "label":  3,
-                                          "area":  7,
+                                          "area":  87,
                                           "bounds":  [
-                                                         316,
-                                                         188,
-                                                         5,
-                                                         2
+                                                         425,
+                                                         217,
+                                                         6,
+                                                         21
                                                      ],
-                                          "removed":  false
+                                          "removed":  true
                                       },
                                       {
                                           "label":  4,
-                                          "area":  221,
+                                          "area":  159,
                                           "bounds":  [
-                                                         424,
-                                                         217,
-                                                         8,
-                                                         40
+                                                         307,
+                                                         237,
+                                                         18,
+                                                         17
                                                      ],
                                           "removed":  true
                                       },
                                       {
                                           "label":  5,
-                                          "area":  186,
+                                          "area":  100,
                                           "bounds":  [
-                                                         307,
-                                                         236,
-                                                         18,
-                                                         28
-                                                     ],
-                                          "removed":  true
-                                      },
-                                      {
-                                          "label":  6,
-                                          "area":  114,
-                                          "bounds":  [
-                                                         308,
-                                                         296,
-                                                         11,
-                                                         26
-                                                     ],
-                                          "removed":  true
-                                      },
-                                      {
-                                          "label":  7,
-                                          "area":  129,
-                                          "bounds":  [
-                                                         382,
-                                                         296,
+                                                         424,
+                                                         241,
                                                          7,
-                                                         35
+                                                         16
                                                      ],
                                           "removed":  true
                                       },
                                       {
                                           "label":  8,
-                                          "area":  3,
+                                          "area":  388,
                                           "bounds":  [
-                                                         325,
-                                                         324,
-                                                         2,
-                                                         2
+                                                         342,
+                                                         284,
+                                                         10,
+                                                         51
                                                      ],
                                           "removed":  true
                                       },
                                       {
                                           "label":  9,
-                                          "area":  3,
+                                          "area":  69,
+                                          "bounds":  [
+                                                         307,
+                                                         299,
+                                                         7,
+                                                         21
+                                                     ],
+                                          "removed":  true
+                                      },
+                                      {
+                                          "label":  10,
+                                          "area":  254,
                                           "bounds":  [
                                                          373,
-                                                         324,
-                                                         3,
-                                                         1
+                                                         300,
+                                                         16,
+                                                         43
+                                                     ],
+                                          "removed":  true
+                                      },
+                                      {
+                                          "label":  11,
+                                          "area":  3,
+                                          "bounds":  [
+                                                         339,
+                                                         337,
+                                                         2,
+                                                         2
                                                      ],
                                           "removed":  true
                                       }
@@ -1141,78 +1152,166 @@
                      384
                  ],
         "stats":  {
-                      "removedPixels":  200258,
-                      "refinedPixels":  6060,
+                      "removedPixels":  201466,
+                      "refinedPixels":  6309,
                       "regions":  [
                                       {
-                                          "label":  2,
-                                          "area":  12,
-                                          "bounds":  [
-                                                         405,
-                                                         194,
-                                                         8,
-                                                         2
-                                                     ],
-                                          "removed":  false
-                                      },
-                                      {
                                           "label":  3,
-                                          "area":  7,
-                                          "bounds":  [
-                                                         265,
-                                                         199,
-                                                         4,
-                                                         3
-                                                     ],
-                                          "removed":  false
-                                      },
-                                      {
-                                          "label":  4,
                                           "area":  3,
                                           "bounds":  [
-                                                         265,
-                                                         209,
-                                                         2,
-                                                         2
+                                                         387,
+                                                         152,
+                                                         3,
+                                                         1
                                                      ],
                                           "removed":  false
                                       },
                                       {
                                           "label":  5,
-                                          "area":  785,
+                                          "area":  8,
                                           "bounds":  [
+                                                         391,
+                                                         153,
+                                                         8,
+                                                         1
+                                                     ],
+                                          "removed":  false
+                                      },
+                                      {
+                                          "label":  6,
+                                          "area":  9,
+                                          "bounds":  [
+                                                         351,
                                                          180,
-                                                         221,
-                                                         25,
-                                                         49
+                                                         7,
+                                                         2
+                                                     ],
+                                          "removed":  false
+                                      },
+                                      {
+                                          "label":  7,
+                                          "area":  6,
+                                          "bounds":  [
+                                                         358,
+                                                         181,
+                                                         6,
+                                                         1
+                                                     ],
+                                          "removed":  false
+                                      },
+                                      {
+                                          "label":  9,
+                                          "area":  3,
+                                          "bounds":  [
+                                                         364,
+                                                         182,
+                                                         3,
+                                                         1
+                                                     ],
+                                          "removed":  false
+                                      },
+                                      {
+                                          "label":  14,
+                                          "area":  81,
+                                          "bounds":  [
+                                                         406,
+                                                         187,
+                                                         15,
+                                                         11
                                                      ],
                                           "removed":  true
                                       },
                                       {
-                                          "label":  6,
-                                          "area":  704,
+                                          "label":  15,
+                                          "area":  12,
+                                          "bounds":  [
+                                                         449,
+                                                         190,
+                                                         5,
+                                                         4
+                                                     ],
+                                          "removed":  false
+                                      },
+                                      {
+                                          "label":  17,
+                                          "area":  3,
+                                          "bounds":  [
+                                                         397,
+                                                         194,
+                                                         3,
+                                                         1
+                                                     ],
+                                          "removed":  false
+                                      },
+                                      {
+                                          "label":  18,
+                                          "area":  5,
+                                          "bounds":  [
+                                                         401,
+                                                         194,
+                                                         5,
+                                                         1
+                                                     ],
+                                          "removed":  false
+                                      },
+                                      {
+                                          "label":  19,
+                                          "area":  141,
+                                          "bounds":  [
+                                                         263,
+                                                         196,
+                                                         13,
+                                                         17
+                                                     ],
+                                          "removed":  true
+                                      },
+                                      {
+                                          "label":  20,
+                                          "area":  846,
+                                          "bounds":  [
+                                                         179,
+                                                         220,
+                                                         25,
+                                                         50
+                                                     ],
+                                          "removed":  true
+                                      },
+                                      {
+                                          "label":  21,
+                                          "area":  697,
                                           "bounds":  [
                                                          434,
                                                          238,
                                                          18,
-                                                         78
+                                                         77
                                                      ],
                                           "removed":  true
                                       },
                                       {
-                                          "label":  7,
-                                          "area":  95,
+                                          "label":  22,
+                                          "area":  1778,
                                           "bounds":  [
-                                                         338,
-                                                         248,
-                                                         10,
-                                                         10
+                                                         270,
+                                                         241,
+                                                         54,
+                                                         80
                                                      ],
                                           "removed":  true
                                       },
                                       {
-                                          "label":  8,
-                                          "area":  438,
+                                          "label":  23,
+                                          "area":  113,
+                                          "bounds":  [
+                                                         337,
+                                                         247,
+                                                         11,
+                                                         12
+                                                     ],
+                                          "removed":  true
+                                      },
+                                      {
+                                          "label":  26,
+                                          "area":  446,
                                           "bounds":  [
                                                          408,
                                                          278,
@@ -1222,35 +1321,13 @@
                                           "removed":  true
                                       },
                                       {
-                                          "label":  9,
-                                          "area":  377,
-                                          "bounds":  [
-                                                         362,
-                                                         282,
-                                                         8,
-                                                         52
-                                                     ],
-                                          "removed":  true
-                                      },
-                                      {
-                                          "label":  10,
-                                          "area":  285,
+                                          "label":  27,
+                                          "area":  271,
                                           "bounds":  [
                                                          265,
-                                                         292,
+                                                         291,
                                                          9,
-                                                         38
-                                                     ],
-                                          "removed":  true
-                                      },
-                                      {
-                                          "label":  11,
-                                          "area":  185,
-                                          "bounds":  [
-                                                         383,
-                                                         296,
-                                                         10,
-                                                         36
+                                                         34
                                                      ],
                                           "removed":  true
                                       }
@@ -1272,138 +1349,127 @@
                      384
                  ],
         "stats":  {
-                      "removedPixels":  200049,
-                      "refinedPixels":  6030,
+                      "removedPixels":  201108,
+                      "refinedPixels":  6247,
                       "regions":  [
                                       {
-                                          "label":  2,
-                                          "area":  14,
+                                          "label":  5,
+                                          "area":  3,
                                           "bounds":  [
-                                                         349,
-                                                         174,
+                                                         404,
+                                                         154,
                                                          3,
-                                                         10
+                                                         1
                                                      ],
                                           "removed":  false
                                       },
                                       {
-                                          "label":  4,
-                                          "area":  4,
+                                          "label":  7,
+                                          "area":  73,
                                           "bounds":  [
-                                                         435,
-                                                         183,
-                                                         3,
-                                                         2
-                                                     ],
-                                          "removed":  false
-                                      },
-                                      {
-                                          "label":  6,
-                                          "area":  9,
-                                          "bounds":  [
-                                                         401,
-                                                         194,
-                                                         8,
-                                                         2
-                                                     ],
-                                          "removed":  false
-                                      },
-                                      {
-                                          "label":  9,
-                                          "area":  814,
-                                          "bounds":  [
-                                                         182,
-                                                         220,
-                                                         25,
-                                                         51
-                                                     ],
-                                          "removed":  true
-                                      },
-                                      {
-                                          "label":  10,
-                                          "area":  467,
-                                          "bounds":  [
-                                                         436,
-                                                         238,
-                                                         18,
-                                                         76
+                                                         416,
+                                                         186,
+                                                         11,
+                                                         12
                                                      ],
                                           "removed":  true
                                       },
                                       {
                                           "label":  11,
-                                          "area":  46,
+                                          "area":  3,
                                           "bounds":  [
-                                                         340,
-                                                         249,
-                                                         6,
-                                                         9
+                                                         408,
+                                                         195,
+                                                         3,
+                                                         1
                                                      ],
-                                          "removed":  true
-                                      },
-                                      {
-                                          "label":  12,
-                                          "area":  470,
-                                          "bounds":  [
-                                                         411,
-                                                         278,
-                                                         13,
-                                                         45
-                                                     ],
-                                          "removed":  true
+                                          "removed":  false
                                       },
                                       {
                                           "label":  13,
-                                          "area":  291,
+                                          "area":  120,
                                           "bounds":  [
-                                                         267,
-                                                         292,
-                                                         9,
-                                                         39
+                                                         266,
+                                                         198,
+                                                         12,
+                                                         13
                                                      ],
                                           "removed":  true
                                       },
                                       {
                                           "label":  14,
-                                          "area":  141,
+                                          "area":  870,
                                           "bounds":  [
-                                                         387,
-                                                         300,
-                                                         8,
-                                                         32
+                                                         181,
+                                                         219,
+                                                         25,
+                                                         52
                                                      ],
                                           "removed":  true
                                       },
                                       {
                                           "label":  15,
-                                          "area":  29,
+                                          "area":  479,
                                           "bounds":  [
-                                                         236,
-                                                         315,
-                                                         3,
-                                                         15
+                                                         436,
+                                                         237,
+                                                         18,
+                                                         77
                                                      ],
                                           "removed":  true
                                       },
                                       {
                                           "label":  16,
-                                          "area":  3,
+                                          "area":  1853,
                                           "bounds":  [
-                                                         283,
-                                                         334,
-                                                         2,
-                                                         2
+                                                         274,
+                                                         241,
+                                                         54,
+                                                         80
+                                                     ],
+                                          "removed":  true
+                                      },
+                                      {
+                                          "label":  17,
+                                          "area":  54,
+                                          "bounds":  [
+                                                         341,
+                                                         248,
+                                                         6,
+                                                         10
                                                      ],
                                           "removed":  true
                                       },
                                       {
                                           "label":  18,
-                                          "area":  7,
+                                          "area":  4,
                                           "bounds":  [
-                                                         283,
-                                                         337,
-                                                         3,
+                                                         238,
+                                                         267,
+                                                         1,
                                                          4
+                                                     ],
+                                          "removed":  false
+                                      },
+                                      {
+                                          "label":  21,
+                                          "area":  478,
+                                          "bounds":  [
+                                                         411,
+                                                         278,
+                                                         13,
+                                                         46
+                                                     ],
+                                          "removed":  true
+                                      },
+                                      {
+                                          "label":  22,
+                                          "area":  284,
+                                          "bounds":  [
+                                                         267,
+                                                         291,
+                                                         10,
+                                                         34
                                                      ],
                                           "removed":  true
                                       }
@@ -1425,96 +1491,195 @@
                      384
                  ],
         "stats":  {
-                      "removedPixels":  201522,
-                      "refinedPixels":  5914,
+                      "removedPixels":  202993,
+                      "refinedPixels":  6217,
                       "regions":  [
                                       {
                                           "label":  2,
-                                          "area":  27,
+                                          "area":  3,
                                           "bounds":  [
-                                                         266,
-                                                         194,
-                                                         6,
-                                                         7
+                                                         407,
+                                                         138,
+                                                         1,
+                                                         3
                                                      ],
                                           "removed":  false
                                       },
                                       {
                                           "label":  3,
-                                          "area":  769,
+                                          "area":  25,
                                           "bounds":  [
-                                                         181,
-                                                         212,
-                                                         25,
-                                                         51
+                                                         383,
+                                                         142,
+                                                         20,
+                                                         6
                                                      ],
-                                          "removed":  true
-                                      },
-                                      {
-                                          "label":  4,
-                                          "area":  461,
-                                          "bounds":  [
-                                                         423,
-                                                         232,
-                                                         15,
-                                                         76
-                                                     ],
-                                          "removed":  true
+                                          "removed":  false
                                       },
                                       {
                                           "label":  5,
-                                          "area":  112,
+                                          "area":  5,
                                           "bounds":  [
-                                                         337,
-                                                         239,
-                                                         15,
-                                                         10
+                                                         403,
+                                                         144,
+                                                         3,
+                                                         3
                                                      ],
-                                          "removed":  true
+                                          "removed":  false
                                       },
                                       {
-                                          "label":  7,
-                                          "area":  226,
+                                          "label":  6,
+                                          "area":  3,
                                           "bounds":  [
-                                                         401,
-                                                         273,
-                                                         11,
-                                                         44
+                                                         434,
+                                                         174,
+                                                         2,
+                                                         2
                                                      ],
-                                          "removed":  true
-                                      },
-                                      {
-                                          "label":  8,
-                                          "area":  387,
-                                          "bounds":  [
-                                                         369,
-                                                         276,
-                                                         12,
-                                                         48
-                                                     ],
-                                          "removed":  true
+                                          "removed":  false
                                       },
                                       {
                                           "label":  9,
-                                          "area":  4,
+                                          "area":  56,
                                           "bounds":  [
-                                                         272,
-                                                         288,
-                                                         1,
+                                                         415,
+                                                         176,
+                                                         12,
+                                                         13
+                                                     ],
+                                          "removed":  true
+                                      },
+                                      {
+                                          "label":  11,
+                                          "area":  7,
+                                          "bounds":  [
+                                                         384,
+                                                         184,
+                                                         6,
+                                                         2
+                                                     ],
+                                          "removed":  false
+                                      },
+                                      {
+                                          "label":  12,
+                                          "area":  5,
+                                          "bounds":  [
+                                                         391,
+                                                         185,
+                                                         5,
+                                                         1
+                                                     ],
+                                          "removed":  false
+                                      },
+                                      {
+                                          "label":  14,
+                                          "area":  11,
+                                          "bounds":  [
+                                                         400,
+                                                         185,
+                                                         8,
                                                          4
                                                      ],
                                           "removed":  false
                                       },
                                       {
-                                          "label":  10,
-                                          "area":  240,
+                                          "label":  15,
+                                          "area":  4,
                                           "bounds":  [
-                                                         256,
-                                                         296,
-                                                         32,
+                                                         410,
+                                                         190,
+                                                         4,
+                                                         1
+                                                     ],
+                                          "removed":  false
+                                      },
+                                      {
+                                          "label":  16,
+                                          "area":  89,
+                                          "bounds":  [
+                                                         265,
+                                                         193,
+                                                         10,
+                                                         12
+                                                     ],
+                                          "removed":  true
+                                      },
+                                      {
+                                          "label":  17,
+                                          "area":  862,
+                                          "bounds":  [
+                                                         181,
+                                                         210,
+                                                         25,
+                                                         53
+                                                     ],
+                                          "removed":  true
+                                      },
+                                      {
+                                          "label":  18,
+                                          "area":  509,
+                                          "bounds":  [
+                                                         424,
+                                                         231,
+                                                         14,
+                                                         78
+                                                     ],
+                                          "removed":  true
+                                      },
+                                      {
+                                          "label":  19,
+                                          "area":  126,
+                                          "bounds":  [
+                                                         337,
+                                                         238,
+                                                         15,
+                                                         11
+                                                     ],
+                                          "removed":  true
+                                      },
+                                      {
+                                          "label":  20,
+                                          "area":  13,
+                                          "bounds":  [
+                                                         240,
+                                                         241,
+                                                         1,
+                                                         13
+                                                     ],
+                                          "removed":  true
+                                      },
+                                      {
+                                          "label":  22,
+                                          "area":  260,
+                                          "bounds":  [
+                                                         401,
+                                                         271,
+                                                         11,
                                                          47
                                                      ],
                                           "removed":  true
+                                      },
+                                      {
+                                          "label":  23,
+                                          "area":  210,
+                                          "bounds":  [
+                                                         261,
+                                                         285,
+                                                         13,
+                                                         40
+                                                     ],
+                                          "removed":  true
+                                      },
+                                      {
+                                          "label":  24,
+                                          "area":  4,
+                                          "bounds":  [
+                                                         300,
+                                                         319,
+                                                         3,
+                                                         2
+                                                     ],
+                                          "removed":  false
                                       }
                                   ]
                   },
@@ -1534,127 +1699,105 @@
                      384
                  ],
         "stats":  {
-                      "removedPixels":  201078,
-                      "refinedPixels":  5817,
+                      "removedPixels":  202212,
+                      "refinedPixels":  6177,
                       "regions":  [
                                       {
-                                          "label":  2,
-                                          "area":  7,
+                                          "label":  5,
+                                          "area":  20,
                                           "bounds":  [
-                                                         350,
-                                                         168,
-                                                         2,
-                                                         5
-                                                     ],
-                                          "removed":  false
-                                      },
-                                      {
-                                          "label":  3,
-                                          "area":  11,
-                                          "bounds":  [
-                                                         245,
-                                                         170,
-                                                         4,
-                                                         5
-                                                     ],
-                                          "removed":  false
-                                      },
-                                      {
-                                          "label":  4,
-                                          "area":  38,
-                                          "bounds":  [
-                                                         427,
-                                                         178,
-                                                         11,
-                                                         7
-                                                     ],
-                                          "removed":  true
-                                      },
-                                      {
-                                          "label":  10,
-                                          "area":  43,
-                                          "bounds":  [
-                                                         262,
-                                                         194,
-                                                         6,
-                                                         10
-                                                     ],
-                                          "removed":  true
-                                      },
-                                      {
-                                          "label":  11,
-                                          "area":  744,
-                                          "bounds":  [
-                                                         177,
-                                                         212,
-                                                         23,
-                                                         51
-                                                     ],
-                                          "removed":  true
-                                      },
-                                      {
-                                          "label":  12,
-                                          "area":  6,
-                                          "bounds":  [
-                                                         431,
-                                                         230,
-                                                         3,
+                                                         393,
+                                                         145,
+                                                         17,
                                                          3
                                                      ],
                                           "removed":  false
                                       },
                                       {
-                                          "label":  13,
-                                          "area":  86,
+                                          "label":  7,
+                                          "area":  60,
                                           "bounds":  [
-                                                         339,
-                                                         239,
-                                                         12,
-                                                         10
+                                                         422,
+                                                         178,
+                                                         15,
+                                                         8
+                                                     ],
+                                          "removed":  true
+                                      },
+                                      {
+                                          "label":  8,
+                                          "area":  18,
+                                          "bounds":  [
+                                                         409,
+                                                         181,
+                                                         13,
+                                                         4
+                                                     ],
+                                          "removed":  false
+                                      },
+                                      {
+                                          "label":  9,
+                                          "area":  47,
+                                          "bounds":  [
+                                                         381,
+                                                         183,
+                                                         27,
+                                                         9
+                                                     ],
+                                          "removed":  true
+                                      },
+                                      {
+                                          "label":  13,
+                                          "area":  92,
+                                          "bounds":  [
+                                                         260,
+                                                         193,
+                                                         10,
+                                                         12
+                                                     ],
+                                          "removed":  true
+                                      },
+                                      {
+                                          "label":  15,
+                                          "area":  838,
+                                          "bounds":  [
+                                                         176,
+                                                         210,
+                                                         24,
+                                                         53
                                                      ],
                                           "removed":  true
                                       },
                                       {
                                           "label":  16,
-                                          "area":  803,
+                                          "area":  14,
                                           "bounds":  [
-                                                         399,
-                                                         271,
-                                                         19,
-                                                         51
+                                                         430,
+                                                         230,
+                                                         6,
+                                                         4
                                                      ],
                                           "removed":  true
                                       },
                                       {
                                           "label":  17,
-                                          "area":  144,
+                                          "area":  101,
                                           "bounds":  [
-                                                         377,
-                                                         284,
-                                                         6,
-                                                         40
+                                                         339,
+                                                         238,
+                                                         12,
+                                                         11
                                                      ],
                                           "removed":  true
                                       },
                                       {
                                           "label":  18,
-                                          "area":  247,
+                                          "area":  271,
                                           "bounds":  [
                                                          251,
-                                                         285,
-                                                         20,
-                                                         44
-                                                     ],
-                                          "removed":  true
-                                      },
-                                      {
-                                          "label":  23,
-                                          "area":  3,
-                                          "bounds":  [
-                                                         293,
-                                                         322,
-                                                         2,
-                                                         2
+                                                         284,
+                                                         19,
+                                                         48
                                                      ],
                                           "removed":  true
                                       }
@@ -1676,20 +1819,10 @@
                      384
                  ],
         "stats":  {
-                      "removedPixels":  238290,
-                      "refinedPixels":  2253,
+                      "removedPixels":  238553,
+                      "refinedPixels":  2099,
                       "regions":  [
-                                      {
-                                          "label":  2,
-                                          "area":  726,
-                                          "bounds":  [
-                                                         415,
-                                                         178,
-                                                         23,
-                                                         52
-                                                     ],
-                                          "removed":  true
-                                      }
+
                                   ]
                   },
         "offset":  [
@@ -1708,20 +1841,10 @@
                      384
                  ],
         "stats":  {
-                      "removedPixels":  241472,
-                      "refinedPixels":  1628,
+                      "removedPixels":  241591,
+                      "refinedPixels":  1556,
                       "regions":  [
-                                      {
-                                          "label":  2,
-                                          "area":  69,
-                                          "bounds":  [
-                                                         313,
-                                                         216,
-                                                         7,
-                                                         13
-                                                     ],
-                                          "removed":  true
-                                      }
+
                                   ]
                   },
         "offset":  [
@@ -1740,8 +1863,8 @@
                      384
                  ],
         "stats":  {
-                      "removedPixels":  239910,
-                      "refinedPixels":  2195,
+                      "removedPixels":  240031,
+                      "refinedPixels":  1967,
                       "regions":  [
 
                                   ]
@@ -1762,22 +1885,22 @@
                      384
                  ],
         "stats":  {
-                      "removedPixels":  240543,
-                      "refinedPixels":  1893,
+                      "removedPixels":  240681,
+                      "refinedPixels":  1872,
                       "regions":  [
                                       {
-                                          "label":  6,
-                                          "area":  3,
+                                          "label":  3,
+                                          "area":  4,
                                           "bounds":  [
                                                          335,
                                                          272,
                                                          1,
-                                                         3
+                                                         4
                                                      ],
                                           "removed":  false
                                       },
                                       {
-                                          "label":  7,
+                                          "label":  4,
                                           "area":  3,
                                           "bounds":  [
                                                          334,
@@ -1805,10 +1928,20 @@
                      384
                  ],
         "stats":  {
-                      "removedPixels":  242046,
-                      "refinedPixels":  1630,
+                      "removedPixels":  242378,
+                      "refinedPixels":  1623,
                       "regions":  [
-
+                                      {
+                                          "label":  2,
+                                          "area":  63,
+                                          "bounds":  [
+                                                         321,
+                                                         163,
+                                                         11,
+                                                         12
+                                                     ],
+                                          "removed":  true
+                                      }
                                   ]
                   },
         "offset":  [
@@ -1827,19 +1960,30 @@
                      384
                  ],
         "stats":  {
-                      "removedPixels":  241520,
-                      "refinedPixels":  2028,
+                      "removedPixels":  241225,
+                      "refinedPixels":  1933,
                       "regions":  [
                                       {
                                           "label":  2,
-                                          "area":  36,
+                                          "area":  87,
                                           "bounds":  [
-                                                         323,
-                                                         130,
-                                                         10,
-                                                         5
+                                                         319,
+                                                         125,
+                                                         16,
+                                                         12
                                                      ],
                                           "removed":  true
+                                      },
+                                      {
+                                          "label":  3,
+                                          "area":  20,
+                                          "bounds":  [
+                                                         300,
+                                                         147,
+                                                         5,
+                                                         5
+                                                     ],
+                                          "removed":  false
                                       }
                                   ]
                   },
@@ -1859,20 +2003,10 @@
                      384
                  ],
         "stats":  {
-                      "removedPixels":  242160,
-                      "refinedPixels":  1744,
+                      "removedPixels":  242197,
+                      "refinedPixels":  1805,
                       "regions":  [
-                                      {
-                                          "label":  2,
-                                          "area":  12,
-                                          "bounds":  [
-                                                         330,
-                                                         123,
-                                                         7,
-                                                         2
-                                                     ],
-                                          "removed":  false
-                                      }
+
                                   ]
                   },
         "offset":  [
@@ -1891,28 +2025,39 @@
                      384
                  ],
         "stats":  {
-                      "removedPixels":  240539,
-                      "refinedPixels":  1968,
+                      "removedPixels":  241111,
+                      "refinedPixels":  1973,
                       "regions":  [
                                       {
-                                          "label":  2,
-                                          "area":  24,
+                                          "label":  3,
+                                          "area":  125,
                                           "bounds":  [
-                                                         321,
-                                                         155,
-                                                         8,
-                                                         4
+                                                         316,
+                                                         150,
+                                                         19,
+                                                         14
                                                      ],
-                                          "removed":  false
+                                          "removed":  true
                                       },
                                       {
-                                          "label":  3,
+                                          "label":  4,
                                           "area":  8,
                                           "bounds":  [
-                                                         433,
-                                                         241,
-                                                         4,
-                                                         3
+                                                         430,
+                                                         243,
+                                                         3,
+                                                         5
+                                                     ],
+                                          "removed":  true
+                                      },
+                                      {
+                                          "label":  5,
+                                          "area":  753,
+                                          "bounds":  [
+                                                         328,
+                                                         283,
+                                                         34,
+                                                         50
                                                      ],
                                           "removed":  true
                                       }

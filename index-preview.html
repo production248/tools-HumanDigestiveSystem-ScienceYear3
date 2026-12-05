@@ -9,14 +9,14 @@
   <title>Pengembaraan Sistem Pencernaan · Edcloud</title>
   <link rel="icon" type="image/png" href="edcloud-app-icon.png">
   <link rel="apple-touch-icon" href="edcloud-app-icon.png">
-  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="manifest" data-href="manifest.webmanifest">
   <link rel="stylesheet" href="css/styles.css">
   <link rel="stylesheet" href="css/eating.css">
 </head>
 <body>
 
   <div class="page-shell" >
-    <script type="module" src="auth-localization.js"></script>
+
     <header class="topbar">
       <div class="brand"><img class="brand-icon" src="edcloud-app-icon.png" width="58" height="58" alt="Edcloud"><div><h1 data-i18n="title">Pengembaraan Sistem Pencernaan</h1><p data-i18n="subtitle">Sains Tahun 3 · Manusia</p></div></div>
       <div class="top-actions">
@@ -65,6 +65,6 @@
   <dialog id="eatingFeedbackDialog" class="eating-risk-dialog" aria-labelledby="eatingRiskTitle"><button class="dialog-close" type="button" data-close="eatingFeedbackDialog" data-label="close">×</button><div class="eyebrow" id="eatingRiskBehaviour"></div><h2 id="eatingRiskTitle" data-i18n="eatRiskTitle"></h2><p id="eatingRiskText"></p><h3 data-i18n="eatImprove"></h3><p id="eatingImproveText"></p><div class="dialog-actions"><button id="eatRetry" type="button" class="secondary-button" data-i18n="eatRetry"></button><button id="eatCorrect" type="button" class="primary-button" data-i18n="eatCorrect"></button></div></dialog>
   <div class="confetti" id="confetti" aria-hidden="true" hidden></div>
   <script src="config.js"></script>
-  <script type="module" src="preview-bootstrap.js"></script>
+  <script src="entry-loader.js" data-entry="preview-bootstrap.js"></script>
 </body>
 </html>

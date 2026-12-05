@@ -1,8 +1,9 @@
-param([string]$AssetRoot='assets/eating-behaviour',[string]$ReviewRoot='test-results/matte-review')
+param([string]$AssetRoot='assets/eating-behaviour',[string]$ReviewRoot='test-results/matte-review',[switch]$FramesOnly)
 $ErrorActionPreference='Stop'
 Add-Type -AssemblyName System.Drawing
 $projectRoot=Split-Path -Parent $PSScriptRoot
 $config=Get-Content -LiteralPath (Join-Path $PSScriptRoot 'eating-matte-config.json') -Encoding UTF8 -Raw | ConvertFrom-Json
+if($FramesOnly){$config=@($config | Where-Object {-not $_.id.EndsWith('-static')})}
 $assetPath=Join-Path $projectRoot $AssetRoot
 $reviewPath=Join-Path $projectRoot $ReviewRoot
 New-Item -ItemType Directory -Path $reviewPath -Force | Out-Null
@@ -31,4 +32,4 @@ foreach($behaviour in @('normal','fast','talking','running','jumping')){
   $contact.Save((Join-Path $reviewPath "$behaviour-contact.png"),[Drawing.Imaging.ImageFormat]::Png);$cg.Dispose();$contact.Dispose()
 }
 $canteen.Dispose();$font.Dispose()
-Write-Output 'Rendered all 25 assets on dark, coloured and actual canteen backgrounds: 75 full-resolution composites and five contact sheets.'
+Write-Output "Rendered $($config.Count) assets on three backgrounds: $($config.Count*3) full-resolution composites and five contact sheets."

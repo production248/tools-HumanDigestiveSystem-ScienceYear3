@@ -1,10 +1,11 @@
-export const durations = [4.5,5.2,7,7,7,4.5];
+﻿export const durations = [4.5,5.2,7,7,7,4.5];
 export function initialState() {
   return {organ:0, reviewIndex:null, foodSelected:'grape', fed:false, stageIndex:0,
     progress:0, foodForm:'whole', playbackMode:'manual', paused:false, completed:false,
     running:false, holding:false, history:[], runId:0, wait:0, chewPulse:0};
 }
 export const displayedIndex = s => !s.fed ? s.organ : s.reviewIndex ?? s.stageIndex;
+export function journeyView(s){const currentStage=displayedIndex(s),progress=isReviewing(s)?1:s.progress;return {currentStage,currentStep:Math.min(5,Math.floor(progress*5)),selectedFood:s.foodSelected,isAutoPlaying:s.fed&&!s.completed&&s.playbackMode==='auto'&&!s.paused&&!isReviewing(s),progress};}
 export const isReviewing = s => s.fed && s.reviewIndex !== null;
 export function formFor(stage,p) {
   if(stage===0) return p===0?'whole':p<.8?'fragments':'bolus';
@@ -25,7 +26,7 @@ export function reduce(state,action) {
       else if(s.history[action.value]) s.reviewIndex=action.value;
       break;
     case 'RETURN_CURRENT': s.reviewIndex=null; break;
-    case 'SELECT': if(!s.fed&&['grape','biscuit','rice'].includes(action.value)) s.foodSelected=action.value; break;
+    case 'SELECT': if(['grape','biscuit','rice'].includes(action.value)&&(!s.fed||action.value!==s.foodSelected)) return {...initialState(),foodSelected:action.value,runId:s.runId+1}; break;
     case 'FEED': if(!s.fed) {s.fed=true; s.organ=0; s.paused=false;} break;
     case 'PLAYBACK':
       if(!s.fed||isReviewing(s)||!['manual','auto'].includes(action.value)) return state;
@@ -79,3 +80,4 @@ export function needsFrame(s) {
   return !isReviewing(s)&&!s.paused&&(s.chewPulse>0||(!s.completed&&s.fed&&
     (s.playbackMode==='auto'||s.running||s.holding)));
 }
+

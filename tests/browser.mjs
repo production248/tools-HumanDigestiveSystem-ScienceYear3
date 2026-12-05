@@ -1,4 +1,4 @@
-import assert from 'node:assert/strict';
+﻿import assert from 'node:assert/strict';
 import {mkdirSync,writeFileSync} from 'node:fs';
 import {browserSession,delay} from './cdp.mjs';
 import {createPreviewServer} from '../scripts/preview-server.mjs';
@@ -9,8 +9,8 @@ const pass=message=>{results.push({test:message,passed:true});console.log('PASS 
 const state=()=>b.evaluate('DigestiveTool.getState()');
 const diag=()=>b.evaluate('DigestiveTool.diagnostics()');
 function experiment(s) {
-  const {organ,reviewIndex,viewIndex,lang,sound,labels,...actual}=s;
-  return actual;
+  const {organ,reviewIndex,viewIndex,lang,sound,labels,currentStage,currentStep,selectedFood,isAutoPlaying,liveProgress,progress,...actual}=s;
+  return {...actual,progress:liveProgress??progress};
 }
 const save=async name=>{writeFileSync('test-results/'+name+'.png',Buffer.from((await b.call('Page.captureScreenshot',{captureBeyondViewport:true})).data,'base64'));};
 async function point(selector){return b.evaluate(`(()=>{const e=document.querySelector(${JSON.stringify(selector)});e.scrollIntoView({block:'center',behavior:'instant'});const r=e.getBoundingClientRect();return {x:r.x+r.width/2,y:r.y+r.height/2};})()`);}
@@ -178,3 +178,4 @@ try {
 } finally {
   writeFileSync('test-results/browser-results.json',JSON.stringify({date:new Date().toISOString(),results,errors:b?.errors,requests:b?.requests},null,2));await b?.close();server.close();
 }
+

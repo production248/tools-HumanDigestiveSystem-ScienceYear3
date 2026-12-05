@@ -1,482 +1,482 @@
-﻿{
-    "method":  "OpenCV 4.13.0 GrabCut with semantic trimaps and per-image polygon corrections; local colour matting in eating-matte.cs",
-    "opencvSource":  "https://docs.opencv.org/4.x/opencv.js",
-    "assets":  [
-                   {
-                       "maskSHA256":  "caf09e2e8de94c05b954085e04b8dbc89ad96f92452baac517d8f47c947b701e",
-                       "source":  "eating-behaviour-normal.jpg",
-                       "id":  "normal-static",
-                       "output":  "processed/normal.png",
-                       "crop":  [
-                                    0,
-                                    0,
-                                    1376,
-                                    768
-                                ],
-                       "mask":  "normal-static.png",
-                       "units":  2,
-                       "sourceSHA256":  "e18ad8dcc2f39d2df1d8e660895ed4c5642e2c229d08fe8e9499d49100d0b648",
-                       "offset":  [
-                                      0,
-                                      0
-                                  ]
-                   },
-                   {
-                       "maskSHA256":  "f405464b1ea926cab7eb4ead454f958ff2ac49dd8f83e4e9de7c82d91be9d952",
-                       "source":  "eating-behaviour-fast.jpg",
-                       "id":  "fast-static",
-                       "output":  "processed/fast.png",
-                       "crop":  [
-                                    0,
-                                    0,
-                                    1376,
-                                    768
-                                ],
-                       "mask":  "fast-static.png",
-                       "units":  2,
-                       "sourceSHA256":  "cb2a5a028650b9d897f6500458a814479c77b355119f2152ff77492b517614a6",
-                       "offset":  [
-                                      0,
-                                      0
-                                  ]
-                   },
-                   {
-                       "maskSHA256":  "ffb691234f1437c46f4e31d46334d7b457bc33141c6d3444df8ec130fe11ad31",
-                       "source":  "eating-behaviour-talking.jpg",
-                       "id":  "talking-static",
-                       "output":  "processed/talking.png",
-                       "crop":  [
-                                    0,
-                                    0,
-                                    1376,
-                                    768
-                                ],
-                       "mask":  "talking-static.png",
-                       "units":  2,
-                       "sourceSHA256":  "fcbf015f8293ee92bd9a54b9ef75e5d35207153af66b62570131d61e816d0efe",
-                       "offset":  [
-                                      0,
-                                      0
-                                  ]
-                   },
-                   {
-                       "maskSHA256":  "430e072749385906ae4c790d3630b747ec066249e9af73e14ff396b2e4eb64cf",
-                       "source":  "eating-behaviour-running.jpg",
-                       "id":  "running-static",
-                       "output":  "processed/running.png",
-                       "crop":  [
-                                    0,
-                                    0,
-                                    1376,
-                                    768
-                                ],
-                       "mask":  "running-static.png",
-                       "units":  2,
-                       "sourceSHA256":  "58ed122f5998e016f586a0bf4a63544b22d0535a73e0d2b09a587e4f0e322f63",
-                       "offset":  [
-                                      0,
-                                      0
-                                  ]
-                   },
-                   {
-                       "maskSHA256":  "65f82e0d251d41a6ef5adc63352a1560fa6137d9ca93f2f867edf8b1401c5042",
-                       "source":  "eating-behaviour-jumping.jpg",
-                       "id":  "jumping-static",
-                       "output":  "processed/jumping.png",
-                       "crop":  [
-                                    0,
-                                    0,
-                                    1376,
-                                    768
-                                ],
-                       "mask":  "jumping-static.png",
-                       "units":  2,
-                       "sourceSHA256":  "4b8a33532c9e6cd42e581772118c44cfac1768760d473148e260ef66cfd7d5c1",
-                       "offset":  [
-                                      0,
-                                      0
-                                  ]
-                   },
-                   {
-                       "maskSHA256":  "b5f0afe3631d507e25b1b2f65e1226e0847bf2487462939f41969c2188775aef",
-                       "source":  "eating-behaviour-slow-spritesheet.jpg",
-                       "id":  "normal-1",
-                       "output":  "frames/normal-1.png",
-                       "crop":  [
-                                    0,
-                                    0,
-                                    688,
-                                    384
-                                ],
-                       "mask":  "normal-1.png",
-                       "units":  1,
-                       "sourceSHA256":  "06023c340041510a390c50939eda190a5deb1c6651568cc6b0e61973cecabd08",
-                       "offset":  [
-                                      0,
-                                      0
-                                  ]
-                   },
-                   {
-                       "maskSHA256":  "d0c5dcf51576a8b74ac9b0f1267d4a4fc9ca93c943f0756fc1794c165b89a095",
-                       "source":  "eating-behaviour-slow-spritesheet.jpg",
-                       "id":  "normal-2",
-                       "output":  "frames/normal-2.png",
-                       "crop":  [
-                                    688,
-                                    0,
-                                    688,
-                                    384
-                                ],
-                       "mask":  "normal-2.png",
-                       "units":  1,
-                       "sourceSHA256":  "06023c340041510a390c50939eda190a5deb1c6651568cc6b0e61973cecabd08",
-                       "offset":  [
-                                      -1,
-                                      0
-                                  ]
-                   },
-                   {
-                       "maskSHA256":  "420a3e63610b962c583bdadda22400fb38db9c842cbfd0bac2c275ea12a4de07",
-                       "source":  "eating-behaviour-slow-spritesheet.jpg",
-                       "id":  "normal-3",
-                       "output":  "frames/normal-3.png",
-                       "crop":  [
-                                    0,
-                                    384,
-                                    688,
-                                    384
-                                ],
-                       "mask":  "normal-3.png",
-                       "units":  1,
-                       "sourceSHA256":  "06023c340041510a390c50939eda190a5deb1c6651568cc6b0e61973cecabd08",
-                       "offset":  [
-                                      0,
-                                      4
-                                  ]
-                   },
-                   {
-                       "maskSHA256":  "643013a486abec71b6d97392aeb8792b2e2879c337a7cfd37f360c31dc7603a8",
-                       "source":  "eating-behaviour-slow-spritesheet.jpg",
-                       "id":  "normal-4",
-                       "output":  "frames/normal-4.png",
-                       "crop":  [
-                                    688,
-                                    384,
-                                    688,
-                                    384
-                                ],
-                       "mask":  "normal-4.png",
-                       "units":  1,
-                       "sourceSHA256":  "06023c340041510a390c50939eda190a5deb1c6651568cc6b0e61973cecabd08",
-                       "offset":  [
-                                      0,
-                                      4
-                                  ]
-                   },
-                   {
-                       "maskSHA256":  "c785bba00cbd27534cfce00351ef299ce14b861f3d5be9c770f6d6b4da7de8a0",
-                       "source":  "eating-behaviour-fast-spritesheet.jpg",
-                       "id":  "fast-1",
-                       "output":  "frames/fast-1.png",
-                       "crop":  [
-                                    0,
-                                    0,
-                                    688,
-                                    384
-                                ],
-                       "mask":  "fast-1.png",
-                       "units":  1,
-                       "sourceSHA256":  "a99eafec36db506e703fc76a6ddf60ca44cd26f4bfd6ed25a0aad869d9fc4cb9",
-                       "offset":  [
-                                      0,
-                                      0
-                                  ]
-                   },
-                   {
-                       "maskSHA256":  "6aaf43ebbd250b74de27b96b8eb4f580cc0a008da2f47a14f3b551ea5d21a221",
-                       "source":  "eating-behaviour-fast-spritesheet.jpg",
-                       "id":  "fast-2",
-                       "output":  "frames/fast-2.png",
-                       "crop":  [
-                                    688,
-                                    0,
-                                    688,
-                                    384
-                                ],
-                       "mask":  "fast-2.png",
-                       "units":  1,
-                       "sourceSHA256":  "a99eafec36db506e703fc76a6ddf60ca44cd26f4bfd6ed25a0aad869d9fc4cb9",
-                       "offset":  [
-                                      -1,
-                                      0
-                                  ]
-                   },
-                   {
-                       "maskSHA256":  "3a0703b7dd45bc27b6a4cc3d8fd890b01399caa22e7fd305d4175c03825fb34b",
-                       "source":  "eating-behaviour-fast-spritesheet.jpg",
-                       "id":  "fast-3",
-                       "output":  "frames/fast-3.png",
-                       "crop":  [
-                                    0,
-                                    384,
-                                    688,
-                                    384
-                                ],
-                       "mask":  "fast-3.png",
-                       "units":  1,
-                       "sourceSHA256":  "a99eafec36db506e703fc76a6ddf60ca44cd26f4bfd6ed25a0aad869d9fc4cb9",
-                       "offset":  [
-                                      0,
-                                      4
-                                  ]
-                   },
-                   {
-                       "maskSHA256":  "d0fa9ad77d9c24b8961e07a6946de6056c20d0c50fbe6dd5043151966cd0ee56",
-                       "source":  "eating-behaviour-fast-spritesheet.jpg",
-                       "id":  "fast-4",
-                       "output":  "frames/fast-4.png",
-                       "crop":  [
-                                    688,
-                                    384,
-                                    688,
-                                    384
-                                ],
-                       "mask":  "fast-4.png",
-                       "units":  1,
-                       "sourceSHA256":  "a99eafec36db506e703fc76a6ddf60ca44cd26f4bfd6ed25a0aad869d9fc4cb9",
-                       "offset":  [
-                                      0,
-                                      4
-                                  ]
-                   },
-                   {
-                       "maskSHA256":  "9d68629044867b787d6a01c934050ba0bfc06032d18664275bdc3b01df27e7c8",
-                       "source":  "eating-behaviour-talking-spritesheet.jpg",
-                       "id":  "talking-1",
-                       "output":  "frames/talking-1.png",
-                       "crop":  [
-                                    0,
-                                    0,
-                                    688,
-                                    384
-                                ],
-                       "mask":  "talking-1.png",
-                       "units":  1,
-                       "sourceSHA256":  "a95a03a5ca9ec19c3be9ce23289731119dfed852ff054024337f9b170c3492d3",
-                       "offset":  [
-                                      0,
-                                      0
-                                  ]
-                   },
-                   {
-                       "maskSHA256":  "db62de299b957a9b4eeeffe5461ddd64291ddf644bab07edc04f1e91e4e09c77",
-                       "source":  "eating-behaviour-talking-spritesheet.jpg",
-                       "id":  "talking-2",
-                       "output":  "frames/talking-2.png",
-                       "crop":  [
-                                    688,
-                                    0,
-                                    688,
-                                    384
-                                ],
-                       "mask":  "talking-2.png",
-                       "units":  1,
-                       "sourceSHA256":  "a95a03a5ca9ec19c3be9ce23289731119dfed852ff054024337f9b170c3492d3",
-                       "offset":  [
-                                      -1,
-                                      0
-                                  ]
-                   },
-                   {
-                       "maskSHA256":  "be096a115c47144b31d2862d741720261ea092439326f127ea1ef813be83de18",
-                       "source":  "eating-behaviour-talking-spritesheet.jpg",
-                       "id":  "talking-3",
-                       "output":  "frames/talking-3.png",
-                       "crop":  [
-                                    0,
-                                    384,
-                                    688,
-                                    384
-                                ],
-                       "mask":  "talking-3.png",
-                       "units":  1,
-                       "sourceSHA256":  "a95a03a5ca9ec19c3be9ce23289731119dfed852ff054024337f9b170c3492d3",
-                       "offset":  [
-                                      0,
-                                      1
-                                  ]
-                   },
-                   {
-                       "maskSHA256":  "cfe697a379772aa78dbe4f828660f0161cec4fb2966a485218439b0ded28dcde",
-                       "source":  "eating-behaviour-talking-spritesheet.jpg",
-                       "id":  "talking-4",
-                       "output":  "frames/talking-4.png",
-                       "crop":  [
-                                    688,
-                                    384,
-                                    688,
-                                    384
-                                ],
-                       "mask":  "talking-4.png",
-                       "units":  1,
-                       "sourceSHA256":  "a95a03a5ca9ec19c3be9ce23289731119dfed852ff054024337f9b170c3492d3",
-                       "offset":  [
-                                      -1,
-                                      0
-                                  ]
-                   },
-                   {
-                       "maskSHA256":  "aae2099a0dfeab34869a5130c048a0f1471e3b139ebc3586c8229d81b0cfb10e",
-                       "source":  "eating-behaviour-running-spritesheet.jpg",
-                       "id":  "running-1",
-                       "output":  "frames/running-1.png",
-                       "crop":  [
-                                    0,
-                                    0,
-                                    688,
-                                    384
-                                ],
-                       "mask":  "running-1.png",
-                       "units":  1,
-                       "sourceSHA256":  "b6a7b9652d153787d669fec77d581b7ea5ffb96c4f8edd4f34c29f30bf4dabb1",
-                       "offset":  [
-                                      0,
-                                      0
-                                  ]
-                   },
-                   {
-                       "maskSHA256":  "dff8328851bc67c1e184c8b213c9e6edda8f1f39f3d94cd2d5e68ad7c4912a76",
-                       "source":  "eating-behaviour-running-spritesheet.jpg",
-                       "id":  "running-2",
-                       "output":  "frames/running-2.png",
-                       "crop":  [
-                                    688,
-                                    0,
-                                    688,
-                                    384
-                                ],
-                       "mask":  "running-2.png",
-                       "units":  1,
-                       "sourceSHA256":  "b6a7b9652d153787d669fec77d581b7ea5ffb96c4f8edd4f34c29f30bf4dabb1",
-                       "offset":  [
-                                      24,
-                                      0
-                                  ]
-                   },
-                   {
-                       "maskSHA256":  "203c0fa2bda45c29880d850329f16cf388fdd43961af54bd7ff588b3f259e373",
-                       "source":  "eating-behaviour-running-spritesheet.jpg",
-                       "id":  "running-3",
-                       "output":  "frames/running-3.png",
-                       "crop":  [
-                                    0,
-                                    384,
-                                    688,
-                                    384
-                                ],
-                       "mask":  "running-3.png",
-                       "units":  1,
-                       "sourceSHA256":  "b6a7b9652d153787d669fec77d581b7ea5ffb96c4f8edd4f34c29f30bf4dabb1",
-                       "offset":  [
-                                      8,
-                                      0
-                                  ]
-                   },
-                   {
-                       "maskSHA256":  "e409d2df947e50b38c953eb3cb236f2ce9efd2b5db0d33554d3d00c54940abb6",
-                       "source":  "eating-behaviour-running-spritesheet.jpg",
-                       "id":  "running-4",
-                       "output":  "frames/running-4.png",
-                       "crop":  [
-                                    688,
-                                    384,
-                                    688,
-                                    384
-                                ],
-                       "mask":  "running-4.png",
-                       "units":  1,
-                       "sourceSHA256":  "b6a7b9652d153787d669fec77d581b7ea5ffb96c4f8edd4f34c29f30bf4dabb1",
-                       "offset":  [
-                                      14,
-                                      0
-                                  ]
-                   },
-                   {
-                       "maskSHA256":  "09c14fd0cf85daf4d5de652f841cb6a69c3c9ae015089615f29403425423d27e",
-                       "source":  "eating-behaviour-jumping-spritesheet.jpg",
-                       "id":  "jumping-1",
-                       "output":  "frames/jumping-1.png",
-                       "crop":  [
-                                    0,
-                                    0,
-                                    688,
-                                    384
-                                ],
-                       "mask":  "jumping-1.png",
-                       "units":  1,
-                       "sourceSHA256":  "a5a53031c1923feec28a45038dc0bbf47868d2734feb818f3143b004d8733bbc",
-                       "offset":  [
-                                      0,
-                                      0
-                                  ]
-                   },
-                   {
-                       "maskSHA256":  "c645340b0ac9b048068d77bf315b5321b0d7ab4d2206b361a755ab9773941438",
-                       "source":  "eating-behaviour-jumping-spritesheet.jpg",
-                       "id":  "jumping-2",
-                       "output":  "frames/jumping-2.png",
-                       "crop":  [
-                                    688,
-                                    0,
-                                    688,
-                                    384
-                                ],
-                       "mask":  "jumping-2.png",
-                       "units":  1,
-                       "sourceSHA256":  "a5a53031c1923feec28a45038dc0bbf47868d2734feb818f3143b004d8733bbc",
-                       "offset":  [
-                                      0,
-                                      0
-                                  ]
-                   },
-                   {
-                       "maskSHA256":  "ba1795f09ca71c4733f770215731ba41562425e2050e4978f21e59d7c4842ce2",
-                       "source":  "eating-behaviour-jumping-spritesheet.jpg",
-                       "id":  "jumping-3",
-                       "output":  "frames/jumping-3.png",
-                       "crop":  [
-                                    0,
-                                    384,
-                                    688,
-                                    384
-                                ],
-                       "mask":  "jumping-3.png",
-                       "units":  1,
-                       "sourceSHA256":  "a5a53031c1923feec28a45038dc0bbf47868d2734feb818f3143b004d8733bbc",
-                       "offset":  [
-                                      0,
-                                      0
-                                  ]
-                   },
-                   {
-                       "maskSHA256":  "7008a5f6da720f74a73be1b47552a1e70781992ed387ac26314444bbc70258a3",
-                       "source":  "eating-behaviour-jumping-spritesheet.jpg",
-                       "id":  "jumping-4",
-                       "output":  "frames/jumping-4.png",
-                       "crop":  [
-                                    688,
-                                    384,
-                                    688,
-                                    384
-                                ],
-                       "mask":  "jumping-4.png",
-                       "units":  1,
-                       "sourceSHA256":  "a5a53031c1923feec28a45038dc0bbf47868d2734feb818f3143b004d8733bbc",
-                       "offset":  [
-                                      0,
-                                      0
-                                  ]
-                   }
-               ],
-    "opencvSHA256":  "63366510248adf3a7eddf3e793dd825404efb7df3749f4d6f8557c7fa4ca8aa0"
+{
+  "method": "OpenCV 4.13.0 GrabCut with semantic trimaps and per-image polygon corrections; local colour matting in eating-matte.cs",
+  "opencvSource": "https://docs.opencv.org/4.x/opencv.js",
+  "assets": [
+    {
+      "maskSHA256": "caf09e2e8de94c05b954085e04b8dbc89ad96f92452baac517d8f47c947b701e",
+      "source": "eating-behaviour-normal.jpg",
+      "id": "normal-static",
+      "output": "processed/normal.png",
+      "crop": [
+        0,
+        0,
+        1376,
+        768
+      ],
+      "mask": "normal-static.png",
+      "units": 2,
+      "sourceSHA256": "e18ad8dcc2f39d2df1d8e660895ed4c5642e2c229d08fe8e9499d49100d0b648",
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "maskSHA256": "f405464b1ea926cab7eb4ead454f958ff2ac49dd8f83e4e9de7c82d91be9d952",
+      "source": "eating-behaviour-fast.jpg",
+      "id": "fast-static",
+      "output": "processed/fast.png",
+      "crop": [
+        0,
+        0,
+        1376,
+        768
+      ],
+      "mask": "fast-static.png",
+      "units": 2,
+      "sourceSHA256": "cb2a5a028650b9d897f6500458a814479c77b355119f2152ff77492b517614a6",
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "maskSHA256": "ffb691234f1437c46f4e31d46334d7b457bc33141c6d3444df8ec130fe11ad31",
+      "source": "eating-behaviour-talking.jpg",
+      "id": "talking-static",
+      "output": "processed/talking.png",
+      "crop": [
+        0,
+        0,
+        1376,
+        768
+      ],
+      "mask": "talking-static.png",
+      "units": 2,
+      "sourceSHA256": "fcbf015f8293ee92bd9a54b9ef75e5d35207153af66b62570131d61e816d0efe",
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "maskSHA256": "430e072749385906ae4c790d3630b747ec066249e9af73e14ff396b2e4eb64cf",
+      "source": "eating-behaviour-running.jpg",
+      "id": "running-static",
+      "output": "processed/running.png",
+      "crop": [
+        0,
+        0,
+        1376,
+        768
+      ],
+      "mask": "running-static.png",
+      "units": 2,
+      "sourceSHA256": "58ed122f5998e016f586a0bf4a63544b22d0535a73e0d2b09a587e4f0e322f63",
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "maskSHA256": "65f82e0d251d41a6ef5adc63352a1560fa6137d9ca93f2f867edf8b1401c5042",
+      "source": "eating-behaviour-jumping.jpg",
+      "id": "jumping-static",
+      "output": "processed/jumping.png",
+      "crop": [
+        0,
+        0,
+        1376,
+        768
+      ],
+      "mask": "jumping-static.png",
+      "units": 2,
+      "sourceSHA256": "4b8a33532c9e6cd42e581772118c44cfac1768760d473148e260ef66cfd7d5c1",
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "maskSHA256": "573b9c5f8259986edb8e0a72c0cdaabdc569634685651941ff3c0f7d4125d9a1",
+      "source": "eating-behaviour-slow-spritesheet.jpg",
+      "id": "normal-1",
+      "output": "frames/normal-1.png",
+      "crop": [
+        0,
+        0,
+        688,
+        384
+      ],
+      "mask": "normal-1.png",
+      "units": 1,
+      "sourceSHA256": "fcc8c0d075f52f19725fd49c5503550feee4f6645cafae75af7b303407c99482",
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "maskSHA256": "ce313ed090fb3297dbd8a7d70009f20c5ef93c05c58ec18fe9b077828d985923",
+      "source": "eating-behaviour-slow-spritesheet.jpg",
+      "id": "normal-2",
+      "output": "frames/normal-2.png",
+      "crop": [
+        688,
+        0,
+        688,
+        384
+      ],
+      "mask": "normal-2.png",
+      "units": 1,
+      "sourceSHA256": "fcc8c0d075f52f19725fd49c5503550feee4f6645cafae75af7b303407c99482",
+      "offset": [
+        -1,
+        0
+      ]
+    },
+    {
+      "maskSHA256": "e8c63bbb29571b6c0edc0041407103e18928ab8358dcc566f4e0efecc2ff285f",
+      "source": "eating-behaviour-slow-spritesheet.jpg",
+      "id": "normal-3",
+      "output": "frames/normal-3.png",
+      "crop": [
+        0,
+        384,
+        688,
+        384
+      ],
+      "mask": "normal-3.png",
+      "units": 1,
+      "sourceSHA256": "fcc8c0d075f52f19725fd49c5503550feee4f6645cafae75af7b303407c99482",
+      "offset": [
+        0,
+        4
+      ]
+    },
+    {
+      "maskSHA256": "387f2f85989108335948440050b7488033f2af57902d61dc1a07b65fc6d69359",
+      "source": "eating-behaviour-slow-spritesheet.jpg",
+      "id": "normal-4",
+      "output": "frames/normal-4.png",
+      "crop": [
+        688,
+        384,
+        688,
+        384
+      ],
+      "mask": "normal-4.png",
+      "units": 1,
+      "sourceSHA256": "fcc8c0d075f52f19725fd49c5503550feee4f6645cafae75af7b303407c99482",
+      "offset": [
+        0,
+        4
+      ]
+    },
+    {
+      "maskSHA256": "13a8f6d881727a0db560f50e67758f029a1a4cb9b78d31c871fd94af65457f12",
+      "source": "eating-behaviour-fast-spritesheet.jpg",
+      "id": "fast-1",
+      "output": "frames/fast-1.png",
+      "crop": [
+        0,
+        0,
+        688,
+        384
+      ],
+      "mask": "fast-1.png",
+      "units": 1,
+      "sourceSHA256": "9b81289a4805ff361309b6a24e75ff531795eb5ad0ae5acff285b87fc3361b58",
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "maskSHA256": "532dc3ef275b0d251551644fe74876a42e954f67d6624fe38a4584ade7dd2edf",
+      "source": "eating-behaviour-fast-spritesheet.jpg",
+      "id": "fast-2",
+      "output": "frames/fast-2.png",
+      "crop": [
+        688,
+        0,
+        688,
+        384
+      ],
+      "mask": "fast-2.png",
+      "units": 1,
+      "sourceSHA256": "9b81289a4805ff361309b6a24e75ff531795eb5ad0ae5acff285b87fc3361b58",
+      "offset": [
+        -1,
+        0
+      ]
+    },
+    {
+      "maskSHA256": "e0da48f522fa9513b5005bf496aa1b9ce18cac8414baf12a8fa95d357f37a5bd",
+      "source": "eating-behaviour-fast-spritesheet.jpg",
+      "id": "fast-3",
+      "output": "frames/fast-3.png",
+      "crop": [
+        0,
+        384,
+        688,
+        384
+      ],
+      "mask": "fast-3.png",
+      "units": 1,
+      "sourceSHA256": "9b81289a4805ff361309b6a24e75ff531795eb5ad0ae5acff285b87fc3361b58",
+      "offset": [
+        0,
+        4
+      ]
+    },
+    {
+      "maskSHA256": "e6bee31d04f184a97b3618df073432f3b7ba554659fd001a96520373d6260741",
+      "source": "eating-behaviour-fast-spritesheet.jpg",
+      "id": "fast-4",
+      "output": "frames/fast-4.png",
+      "crop": [
+        688,
+        384,
+        688,
+        384
+      ],
+      "mask": "fast-4.png",
+      "units": 1,
+      "sourceSHA256": "9b81289a4805ff361309b6a24e75ff531795eb5ad0ae5acff285b87fc3361b58",
+      "offset": [
+        0,
+        4
+      ]
+    },
+    {
+      "maskSHA256": "a21fc9c7597b9743427962c6d7020011ffd1240bfbb62efadc47e0ea2c158c30",
+      "source": "eating-behaviour-talking-spritesheet.jpg",
+      "id": "talking-1",
+      "output": "frames/talking-1.png",
+      "crop": [
+        0,
+        0,
+        688,
+        384
+      ],
+      "mask": "talking-1.png",
+      "units": 1,
+      "sourceSHA256": "ebffa447957585530d97fb516b68dde48ae75aa9630ac41671661e3892e7ba21",
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "maskSHA256": "c32502d26abeb1af9d474c49a914927bee75cf19786aa4ddd2be1c62e02eef88",
+      "source": "eating-behaviour-talking-spritesheet.jpg",
+      "id": "talking-2",
+      "output": "frames/talking-2.png",
+      "crop": [
+        688,
+        0,
+        688,
+        384
+      ],
+      "mask": "talking-2.png",
+      "units": 1,
+      "sourceSHA256": "ebffa447957585530d97fb516b68dde48ae75aa9630ac41671661e3892e7ba21",
+      "offset": [
+        -1,
+        0
+      ]
+    },
+    {
+      "maskSHA256": "ab3ca22ca476450960c1d1b62af32aa049411caf1a9687225fa6ae300dd9887a",
+      "source": "eating-behaviour-talking-spritesheet.jpg",
+      "id": "talking-3",
+      "output": "frames/talking-3.png",
+      "crop": [
+        0,
+        384,
+        688,
+        384
+      ],
+      "mask": "talking-3.png",
+      "units": 1,
+      "sourceSHA256": "ebffa447957585530d97fb516b68dde48ae75aa9630ac41671661e3892e7ba21",
+      "offset": [
+        0,
+        1
+      ]
+    },
+    {
+      "maskSHA256": "3f84d7b70af43103bae1848dcada5c2c04d75fc84216891c23c8ac7459eabf6f",
+      "source": "eating-behaviour-talking-spritesheet.jpg",
+      "id": "talking-4",
+      "output": "frames/talking-4.png",
+      "crop": [
+        688,
+        384,
+        688,
+        384
+      ],
+      "mask": "talking-4.png",
+      "units": 1,
+      "sourceSHA256": "ebffa447957585530d97fb516b68dde48ae75aa9630ac41671661e3892e7ba21",
+      "offset": [
+        -1,
+        0
+      ]
+    },
+    {
+      "maskSHA256": "bd28069902007fdff16840b4bb719ada3e3a628780f51ac9fda33f9794bf7d09",
+      "source": "eating-behaviour-running-spritesheet.jpg",
+      "id": "running-1",
+      "output": "frames/running-1.png",
+      "crop": [
+        0,
+        0,
+        688,
+        384
+      ],
+      "mask": "running-1.png",
+      "units": 1,
+      "sourceSHA256": "3a65befb3db242b65486d81490e6ae559449130c1865506332af71eec20fc194",
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "maskSHA256": "b4541cf8755c4767b6592f49cb5270e309f87199750cdf26778cd8c73ca7fd40",
+      "source": "eating-behaviour-running-spritesheet.jpg",
+      "id": "running-2",
+      "output": "frames/running-2.png",
+      "crop": [
+        688,
+        0,
+        688,
+        384
+      ],
+      "mask": "running-2.png",
+      "units": 1,
+      "sourceSHA256": "3a65befb3db242b65486d81490e6ae559449130c1865506332af71eec20fc194",
+      "offset": [
+        24,
+        0
+      ]
+    },
+    {
+      "maskSHA256": "9f746a688cdbf925d9b11e62234fd95d1bb73bfb171b5f533d0de79efa1cb105",
+      "source": "eating-behaviour-running-spritesheet.jpg",
+      "id": "running-3",
+      "output": "frames/running-3.png",
+      "crop": [
+        0,
+        384,
+        688,
+        384
+      ],
+      "mask": "running-3.png",
+      "units": 1,
+      "sourceSHA256": "3a65befb3db242b65486d81490e6ae559449130c1865506332af71eec20fc194",
+      "offset": [
+        8,
+        0
+      ]
+    },
+    {
+      "maskSHA256": "32639131693261d477a5a32b36410a42289e1e0f94ee930cd5a3962b56697305",
+      "source": "eating-behaviour-running-spritesheet.jpg",
+      "id": "running-4",
+      "output": "frames/running-4.png",
+      "crop": [
+        688,
+        384,
+        688,
+        384
+      ],
+      "mask": "running-4.png",
+      "units": 1,
+      "sourceSHA256": "3a65befb3db242b65486d81490e6ae559449130c1865506332af71eec20fc194",
+      "offset": [
+        14,
+        0
+      ]
+    },
+    {
+      "maskSHA256": "0398b9d575308f10a2c6962661d4e0973ec3aa94b98466cd14c2a7d42664bf94",
+      "source": "eating-behaviour-jumping-spritesheet.jpg",
+      "id": "jumping-1",
+      "output": "frames/jumping-1.png",
+      "crop": [
+        0,
+        0,
+        688,
+        384
+      ],
+      "mask": "jumping-1.png",
+      "units": 1,
+      "sourceSHA256": "9d6bbbfb49ad6f3b1841c4ab18b83213e7dd4f7de13d7c63c27ee55532267e65",
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "maskSHA256": "211f07bc030d6d2501490df604a9a99e4e081a97a24e71d90cd5644af27c0c90",
+      "source": "eating-behaviour-jumping-spritesheet.jpg",
+      "id": "jumping-2",
+      "output": "frames/jumping-2.png",
+      "crop": [
+        688,
+        0,
+        688,
+        384
+      ],
+      "mask": "jumping-2.png",
+      "units": 1,
+      "sourceSHA256": "9d6bbbfb49ad6f3b1841c4ab18b83213e7dd4f7de13d7c63c27ee55532267e65",
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "maskSHA256": "6e51269b6846f4ac88018297a13320a9da5f5cad41d18196ca6c1bd2d43ffd21",
+      "source": "eating-behaviour-jumping-spritesheet.jpg",
+      "id": "jumping-3",
+      "output": "frames/jumping-3.png",
+      "crop": [
+        0,
+        384,
+        688,
+        384
+      ],
+      "mask": "jumping-3.png",
+      "units": 1,
+      "sourceSHA256": "9d6bbbfb49ad6f3b1841c4ab18b83213e7dd4f7de13d7c63c27ee55532267e65",
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "maskSHA256": "4789b7f3dbd53ba882536e7c93b0c2f3d49ca788b8c028d6704c5c09ab4339c4",
+      "source": "eating-behaviour-jumping-spritesheet.jpg",
+      "id": "jumping-4",
+      "output": "frames/jumping-4.png",
+      "crop": [
+        688,
+        384,
+        688,
+        384
+      ],
+      "mask": "jumping-4.png",
+      "units": 1,
+      "sourceSHA256": "9d6bbbfb49ad6f3b1841c4ab18b83213e7dd4f7de13d7c63c27ee55532267e65",
+      "offset": [
+        0,
+        0
+      ]
+    }
+  ],
+  "opencvSHA256": "63366510248adf3a7eddf3e793dd825404efb7df3749f4d6f8557c7fa4ca8aa0"
 }

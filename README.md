@@ -1,3 +1,9 @@
+> 最新五张动作表已重新处理为20帧，过程与验收见 [FRAME-REFRESH-REPORT.md](FRAME-REFRESH-REPORT.md)。
+
+> 2026-12-05：全项目透明背景审计已完成，检查85张图片、修复54张PNG。详见 [TRANSPARENCY-AUDIT.md](TRANSPARENCY-AUDIT.md)。现在可以直接双击 index.html 或 index-preview.html 本地预览；HTTP(S)正式入口仍要求Edcloud授权。后文关于必须使用HTTP的说明属于旧版本。
+
+> 最新更新：消化之旅左右阶段同步修复及实际检查见 [STAGE-SYNC-REPORT.md](STAGE-SYNC-REPORT.md)。下文素材去背修改范围为上一轮记录。
+
 # Edcloud · 人体消化之旅
 
 马来西亚三年级科学互动工具，纯 HTML、CSS、Vanilla JavaScript，无运行依赖。包含“食物消化之旅”和新增的“进食行为模拟器”两个 Tab，默认打开食物消化之旅。沿用原有九张消化系统图片、官方 Logo、生产授权模块及共享组件。

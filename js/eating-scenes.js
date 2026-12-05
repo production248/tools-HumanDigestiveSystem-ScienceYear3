@@ -1,13 +1,13 @@
-﻿// Real action frames replace the former rigid-limb approximation. Furniture is
+// Real action frames replace the former rigid-limb approximation. Furniture is
 // locked to frame 1; only the people above the table change in seated scenes.
 import {eatingPose} from './eating-timeline.js';
-const root='assets/eating-behaviour/frames/';
+import {eatingFrameSource} from './eating-assets.js';
 const initialRoot='assets/eating-behaviour/processed/';
 const ids=['normal','fast','talking','running','jumping'];
 const faces={
-  normal:[[[346,101,367,101,354,124]],[[337,103,357,103,349,125]],[[338,100,360,100,351,128]],[[338,101,358,101,349,126]]],
-  fast:[[[335,115,355,114,344,135]],[[337,101,358,101,345,127]],[[337,101,358,101,345,127]],[[335,100,356,100,347,126]]],
-  talking:[[[255,101,273,99,265,126],[379,102,402,102,392,128]],[[251,99,273,96,265,123],[397,99,413,99,405,124]],[[249,98,273,96,267,125],[393,99,411,99,400,125]],[[252,99,273,99,265,123],[395,100,415,100,405,126]]]
+  normal:[[[332,96,359,96,344,117]],[[330,105,354,106,340,126]],[[335,103,360,105,346,130]],[[338,103,361,104,348,122]]],
+  fast:[[[313,132,339,134,331,153]],[[319,117,341,118,333,143]],[[325,105,349,108,342,137]],[[326,118,350,120,336,140]]],
+  talking:[[[259,106,280,103,269,128],[383,104,407,107,395,126]],[[264,104,281,104,273,124],[368,103,391,107,381,128]],[[254,95,277,94,267,116],[370,97,394,100,379,118]],[[249,98,271,98,261,118],[371,95,392,99,380,119]]]
 };
 const set=(node,key,value)=>node?.setAttribute(key,String(value));
 export class EatingScene{
@@ -18,7 +18,7 @@ export class EatingScene{
   }
   preload(){
     const paths=['assets/eating-behaviour/eating-behaviour-canteen-background.jpg'];
-    for(const id of ids)paths.push(initialRoot+id+'.png',...[1,2,3,4].map(n=>root+id+'-'+n+'.png'));
+    for(const id of ids)paths.push(initialRoot+id+'.png',...[1,2,3,4].map(n=>eatingFrameSource(id,n)));
     this.decoded=[];
     return Promise.allSettled(paths.map(async path=>{const image=new Image();image.src=path;await image.decode();this.decoded.push(image);})).then(results=>results.every(r=>r.status==='fulfilled'));
   }
@@ -28,14 +28,14 @@ export class EatingScene{
     const regions=id==='talking'?'<path d="M192 0H318V198L293 207L235 212V273L192 278Z"/><path d="M340 0H501V196L416 198H367L340 195Z"/>':'<rect x="260" y="0" width="174" height="202"/>';
     const image=(href,extra='')=>`<image href="${href}" width="688" height="384" ${extra}/>`;
     const layers=[0,1,2,3].map(frame=>{
-      const path=root+id+'-'+(frame+1)+'.png';
+      const path=eatingFrameSource(id,frame+1);
       const details=(faces[id]?.[frame]||[]).map(([lx,ly,rx,ry,mx,my],actor)=>{
         const prefix=`face${frame}-${actor}`;
         return `<defs><clipPath id="${prefix}-mouth"><ellipse cx="${mx}" cy="${my}" rx="12" ry="7"/></clipPath><clipPath id="${prefix}-cheeks"><ellipse cx="${mx-13}" cy="${my-4}" rx="6" ry="7"/><ellipse cx="${mx+12}" cy="${my-4}" rx="6" ry="7"/></clipPath></defs><g clip-path="url(#${prefix}-mouth)">${image(path,`data-mouth data-actor="${actor}" data-my="${my}"`)}</g><g clip-path="url(#${prefix}-cheeks)">${image(path,`data-cheeks data-actor="${actor}" data-my="${my}"`)}</g>${[[lx,ly],[rx,ry]].map(([x,y])=>`<ellipse data-blink data-actor="${actor}" cx="${x}" cy="${y}" rx="6" ry="0" fill="#dfa779"/>`).join('')}`;
       }).join('');
       return `<g data-action-frame="${frame}" style="display:none">${image(path,this.seated?'clip-path="url(#eatingPeopleClip)"':'')}${details}${this.seated?`<g clip-path="url(#eatingPeopleClip)"><g clip-path="url(#eatingShirtClip)">${image(path,'data-breathing')}</g></g>`:''}</g>`;
     }).join('');
-    this.host.innerHTML=`<svg class="eating-scene-svg" role="img"><defs><filter id="eatingShadowBlur" x="-50%" y="-180%" width="200%" height="460%"><feGaussianBlur stdDeviation="3"/></filter><clipPath id="eatingPeopleClip">${regions}</clipPath><mask id="eatingFurnitureMask"><rect width="688" height="384" fill="white"/><g fill="black">${regions}</g></mask><clipPath id="eatingShirtClip"><ellipse cx="${id==='talking'?239:375}" cy="174" rx="17" ry="19"/></clipPath></defs><image id="eatingBackground" href="assets/eating-behaviour/eating-behaviour-canteen-background.jpg" width="1376" preserveAspectRatio="xMidYMid slice"/><g id="eatingPlacement"><ellipse id="eatingShadow" cx="${id==='talking'?357:354}" cy="${this.seated?371:360}" rx="${id==='talking'?192:this.seated?115:54}" ry="7" fill="#624728" opacity=".22" filter="url(#eatingShadowBlur)"/><g id="eatingLocomotion"><g id="eatingInitial">${image(initialRoot+id+'.png')}</g><g id="eatingAction" style="display:none">${this.seated?image(root+id+'-1.png','id="eatingFurniture" mask="url(#eatingFurnitureMask)"'):''}${layers}</g></g></g></svg>`;
+    this.host.innerHTML=`<svg class="eating-scene-svg" role="img"><defs><filter id="eatingShadowBlur" x="-50%" y="-180%" width="200%" height="460%"><feGaussianBlur stdDeviation="3"/></filter><clipPath id="eatingPeopleClip">${regions}</clipPath><mask id="eatingFurnitureMask"><rect width="688" height="384" fill="white"/><g fill="black">${regions}</g></mask><clipPath id="eatingShirtClip"><ellipse cx="${id==='talking'?239:375}" cy="174" rx="17" ry="19"/></clipPath></defs><image id="eatingBackground" href="assets/eating-behaviour/eating-behaviour-canteen-background.jpg" width="1376" preserveAspectRatio="xMidYMid slice"/><g id="eatingPlacement"><ellipse id="eatingShadow" cx="${id==='talking'?357:354}" cy="${this.seated?371:360}" rx="${id==='talking'?192:this.seated?115:54}" ry="7" fill="#624728" opacity=".22" filter="url(#eatingShadowBlur)"/><g id="eatingLocomotion"><g id="eatingInitial">${image(initialRoot+id+'.png')}</g><g id="eatingAction" style="display:none">${this.seated?image(eatingFrameSource(id,1),'id="eatingFurniture" mask="url(#eatingFurnitureMask)"'):''}${layers}</g></g></g></svg>`;
     this.svg=this.host.querySelector('svg');this.layers=[...this.host.querySelectorAll('[data-action-frame]')];
     this.update(0,false);
   }
